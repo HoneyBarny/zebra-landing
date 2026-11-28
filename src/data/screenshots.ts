@@ -2,17 +2,17 @@ export const screenshots = {
   dailyCheckIn: {
     id: 'daily-check-in',
     src: '/screenshots/daily-tracking.png',
-    alt: 'Zebra iPhone symptom tracker check-in for POTS, dysautonomia, EDS, and Fibromyalgia showing symptoms, triggers, hydration, medications, and notes in one record.',
-    width: 1530,
-    height: 3036,
+    alt: 'Zebra Today screen on iPhone: a one-tap check-in comparing today with your usual (better, about usual, worse, much worse or not sure), with symptoms to add below.',
+    width: 1412,
+    height: 2960,
     label: 'Daily check-in',
   },
   appointmentPreparation: {
     id: 'appointment-preparation',
     src: '/screenshots/appointment-preparation.png',
-    alt: 'Zebra doctor-ready report and appointment preparation screen showing changed symptoms, a doctor report preview, and patient-entered history for a specialist visit.',
-    width: 1530,
-    height: 3036,
+    alt: 'Zebra Prepare screen on iPhone: "Things I want to raise" with your Top 3 for the next appointment, and what changed most in the last 30 days.',
+    width: 1412,
+    height: 2960,
     label: 'Appointment preparation',
   },
   patternComparison: {
