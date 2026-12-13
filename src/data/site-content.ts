@@ -1781,7 +1781,7 @@ export const privacyPage = {
   backLabel: 'Back to Zebra',
   eyebrow: 'Privacy',
   title: 'Privacy Policy',
-  updated: 'Last updated: November 7, 2026',
+  updated: 'Last updated: December 13, 2026',
   intro: [
     'Zebra is a symptom tracker for people with POTS, EDS, and Fibromyalgia. This policy covers both the Zebra app and this website.',
     'The app and the website are separate. The app keeps your health data on your device and in your own iCloud, and never sends it to us. Both send anonymous usage counts with no health information (see below). The website is marketing, and — only if you agree to it — measures how well our ads work. Nothing connects the two: this website cannot see anything you enter in the app, and the app does not report back to this website.',
@@ -1816,6 +1816,7 @@ export const privacyPage = {
       paragraphs: [
         'Zebra Premium subscriptions are processed entirely through Apple. We do not collect, see, or store your payment information. Subscription management is handled through your Apple ID account.',
         'To check whether Premium is active, the app uses RevenueCat, a subscription service. RevenueCat receives your App Store purchase and subscription records, an anonymous identifier the app creates, and the technical information any network request carries, such as your IP address. It does not receive your health data, and the app does not give it your name or email address.',
+        'The app also passes RevenueCat a token from Apple. RevenueCat uses it to ask Apple whether one of our App Store ads led to the install and, if so, which campaign and search keyword it came from. We use this to see which of our ads work. The token contains no health data, and the app does not use your device’s advertising identifier or follow you across other apps and websites.',
       ],
     },
     {

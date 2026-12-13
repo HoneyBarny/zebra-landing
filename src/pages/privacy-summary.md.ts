@@ -5,7 +5,7 @@ import { siteConfig, toAbsoluteUrl } from '../data/site-config';
 export const GET: APIRoute = () => {
   const body = `# Zebra Privacy Summary
 
-Last updated: 2026-11-07
+Last updated: 2026-12-13
 
 Zebra is private by design. The current landing page describes Zebra as an iPhone app that does not require a Zebra account and does not run a separate Zebra health-data server.
 
@@ -16,6 +16,7 @@ Zebra is private by design. The current landing page describes Zebra as an iPhon
 - Zebra does not run a separate Zebra health-data server.
 - Zebra summarizes patient-entered history for the user's own care conversations.
 - The iOS app contains no advertising SDK. It sends anonymous usage events (app opened, onboarding steps, first entry, paywall shown, purchase) to PostHog, with a random ID, no IP address kept, no location and no health information. Users can turn this off in Me → Data and privacy.
+- The iOS app passes RevenueCat, its subscription service, a token from Apple. RevenueCat uses it to ask Apple which Apple Ads campaign and search keyword led to the install, if any. It contains no health data and does not use the device's advertising identifier.
 
 ## Marketing Website
 
