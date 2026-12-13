@@ -222,6 +222,23 @@ h3 {
   gap: 8px;
 }
 
+/* The header switcher is a popover on phones only. Undo the browser's popover
+   box so wider screens keep the plain row of links. */
+.locale-switcher[popover] {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  overflow: visible;
+}
+
+.locale-toggle {
+  display: none;
+}
+
 .locale-switcher a,
 .footer-locale-switcher a {
   display: inline-flex;
@@ -2989,6 +3006,76 @@ h3 {
 
   .mobile-sticky-cta {
     display: flex;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 160ms ease, visibility 160ms;
+  }
+
+  .mobile-sticky-cta.is-visible {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  /* Browsers without popover support keep the row of language links. */
+  @supports selector(:popover-open) {
+    .site-header {
+      position: relative;
+    }
+
+    .site-header:has(.locale-toggle) .brand-lockup {
+      max-width: calc(100% - 124px);
+    }
+
+    .locale-toggle {
+      position: absolute;
+      top: 28px;
+      right: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--text-soft);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .locale-toggle::after {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border: solid currentColor;
+      border-width: 0 2px 2px 0;
+      transform: translateY(-2px) rotate(45deg);
+    }
+
+    .locale-switcher[popover] {
+      position: absolute;
+      inset: 78px 12px auto auto;
+      width: auto;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: #fff;
+      box-shadow: var(--shadow-card);
+    }
+
+    .locale-switcher[popover]:not(:popover-open) {
+      display: none;
+    }
+
+    .locale-switcher[popover]:popover-open {
+      display: grid;
+    }
+
+    .locale-switcher[popover] a {
+      min-height: 44px;
+    }
   }
 }
 

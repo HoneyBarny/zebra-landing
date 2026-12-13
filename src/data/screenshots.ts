@@ -52,10 +52,11 @@ export const screenshots = {
 export const heroShowcase = [
   {
     kind: 'video',
-    src: '/videos/zebra-intro.mp4',
+    src: '/videos/zebra-intro-2026-12.mp4',
+    poster: '/videos/zebra-intro-2026-12.webp',
     alt: 'Zebra iPhone app intro video showing symptom tracking, appointment preparation, and doctor-ready report screens.',
-    width: 1080,
-    height: 1920,
+    width: 720,
+    height: 1226,
     label: 'Zebra intro',
     meta: 'See the app in motion',
   },

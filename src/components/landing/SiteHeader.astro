@@ -28,6 +28,10 @@ interface Props {
 }
 
 const { brand, links, localeSwitcher, logoOnly = false } = Astro.props;
+
+const currentLocale =
+  localeSwitcher?.links.find((link) => link.href !== '/' && Astro.url.pathname.startsWith(link.href)) ??
+  localeSwitcher?.links[0];
 ---
 
 <header class="site-header">
@@ -44,6 +48,11 @@ const { brand, links, localeSwitcher, logoOnly = false } = Astro.props;
       <p class="brand-subtitle">{brand.subtitle}</p>
     </div>
   </a>
+  {!logoOnly && localeSwitcher && currentLocale && (
+    <button class="locale-toggle" type="button" popovertarget="locale-menu" aria-label={`${localeSwitcher.label}: ${currentLocale.label}`}>
+      {currentLocale.label}
+    </button>
+  )}
   {!logoOnly && (
     <div class="header-actions">
       <nav class="site-nav" aria-label="Primary">
@@ -54,7 +63,7 @@ const { brand, links, localeSwitcher, logoOnly = false } = Astro.props;
         ))}
       </nav>
       {localeSwitcher && (
-        <nav class="locale-switcher" aria-label={localeSwitcher.label}>
+        <nav class="locale-switcher" id="locale-menu" popover aria-label={localeSwitcher.label}>
           {localeSwitcher.links.map((link) => (
             <a href={link.href} lang={link.locale}>
               {link.flag && <span class="locale-flag" aria-hidden="true">{link.flag}</span>}
