@@ -2,6 +2,7 @@
 interface Props {
   kind?: 'image' | 'video';
   src: string;
+  poster?: string;
   alt: string;
   width: number;
   height: number;
@@ -16,6 +17,7 @@ interface Props {
 const {
   kind = 'image',
   src,
+  poster,
   alt,
   width,
   height,
@@ -49,7 +51,7 @@ const responsiveSizes = '(max-width: 740px) 82vw, (max-width: 1100px) 34vw, 360p
   )}
   <div class="phone-media-frame">
     {kind === 'video' ? (
-      <video class="phone-media-asset" autoplay muted loop playsinline preload="metadata" aria-label={alt}>
+      <video class="phone-media-asset" autoplay muted loop playsinline preload="metadata" poster={poster} aria-label={alt}>
         <source src={src} />
       </video>
     ) : (
@@ -69,3 +71,14 @@ const responsiveSizes = '(max-width: 740px) 82vw, (max-width: 1100px) 34vw, 360p
     )}
   </div>
 </figure>
+
+<script>
+  // People who ask for less motion get the still image and a play button.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll<HTMLVideoElement>('video.phone-media-asset').forEach((video) => {
+      video.autoplay = false;
+      video.controls = true;
+      video.load();
+    });
+  }
+</script>

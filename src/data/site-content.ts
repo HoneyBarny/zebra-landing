@@ -1210,7 +1210,7 @@ const faqItemsEnglish = [
   {
     question: 'Is Zebra free? What does Premium add?',
     answer:
-      'Tracking, the Prepare tab, the in-app preview of your 30-day summary, and CSV export are free. In Understand, the free view covers the last 30 days. Premium adds PDF export of your summary, history beyond 30 days in Understand, pattern comparison, and insight history. It is available monthly, yearly, or as a one-time purchase.',
+      'Tracking, the Prepare tab, the in-app preview of your 30-day summary, and CSV export are free. In Understand, the free view covers the last 30 days. Premium adds PDF export of your summary, history beyond 30 days in Understand, pattern comparison, and insight history. Premium is $4.99 a month or $39.99 a year, with a 7-day free trial for new subscribers, or $59.99 once with no renewal. Prices are in US dollars and vary by country.',
   },
   {
     question: 'Where is my data stored?',
@@ -1416,7 +1416,7 @@ export const homePageEnglish = {
         points: ['Open Prepare and read what changed', 'Point to dates and how often', 'Keep your questions in front of you'],
       },
     ],
-    ctaNote: 'Track free. Export the PDF summary with Premium.',
+    ctaNote: 'Track free. Export the PDF summary with Premium: $4.99 a month, $39.99 a year, or $59.99 once.',
   },
   treatmentContext: {
     id: 'medication-changes',

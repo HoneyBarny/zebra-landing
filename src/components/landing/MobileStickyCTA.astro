@@ -17,3 +17,16 @@ const { href, label, note, badgeUrl, badgeAlt, ariaLabel = 'Download Zebra on th
   <span>{note}</span>
   <AppStoreBadge href={href} src={badgeUrl} alt={badgeAlt} className="mobile-sticky-badge" trackingLocation="mobile_sticky" />
 </aside>
+
+<script>
+  // The bar repeats the main App Store button, so it stays out of the way while
+  // that button is on screen.
+  const bar = document.querySelector('.mobile-sticky-cta');
+  const mainButton = document.querySelector('[data-cta-location="hero_badge"]');
+
+  if (bar && mainButton) {
+    new IntersectionObserver(([entry]) => {
+      bar.classList.toggle('is-visible', !entry.isIntersecting);
+    }).observe(mainButton);
+  }
+</script>
