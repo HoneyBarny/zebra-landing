@@ -6,7 +6,7 @@ description: "Learn what to record during POTS home test notes: posture, timing,
 excerpt: "A practical guide to recording home orthostatic heart rate, blood pressure, symptoms, and context for POTS or orthostatic intolerance conversations."
 author: "roman-bun"
 publishedAt: "2026-08-08"
-updatedAt: "2026-11-22"
+updatedAt: "2026-12-20"
 nextReview: "2027-02-08"
 lastReviewed: "2026-11-22"
 featured: false
@@ -75,6 +75,8 @@ If you already record lying, sitting, or standing measurements, write down the s
 
 Zebra's [orthostatic vitals tracker](/orthostatic-vitals-test/) is built for that kind of patient-entered record. It keeps readings with symptoms, notes, medications, hydration, salt context, and later [doctor report](/doctor-report/) prep.
 
+**Prefer paper?** Print the free one-page standing test log: [US Letter PDF](/standing-test-log-letter.pdf) or [A4 PDF](/standing-test-log-a4.pdf). No sign-up.
+
 ## Can you test for POTS at home?
 
 **Short answer:** no, not as a diagnosis. A home check can record heart rate and blood pressure lying and standing, along with symptoms and context, so a clinician can judge the pattern. POTS is diagnosed by a clinician, using the test results, symptoms and other causes ruled out. The [American College of Cardiology 2022 expert consensus](https://www.jacc.org/doi/10.1016/j.jacc.2022.02.003) describes the active stand test that clinics use; if you try a home version, follow your clinician's instructions and stop if you feel unsafe.
@@ -98,7 +100,7 @@ Clinical sources describe active standing tests and tilt table tests as part of 
 
 Write home notes as observations:
 
-- "standing minute 2, dizzy, HR 112, BP 110/72"
+- "standing minute 3, dizzy, HR 112, BP 110/72"
 - "lying down helped after 4 minutes"
 - "I had taken morning medication"
 - "Can we review what this means?"
@@ -148,7 +150,8 @@ Useful labels include:
 - lying baseline after quiet rest
 - sitting baseline if lying is not possible
 - standing immediately
-- standing minute 2
+- standing minute 1
+- standing minute 3
 - standing minute 5
 - standing minute 10, only if safe and clinician-approved
 - recovery after sitting or lying down
@@ -172,7 +175,7 @@ Example:
 | Time | Position | HR | BP | Symptoms |
 | --- | --- | --- | --- | --- |
 | Baseline | Lying | 72 | 112/70 | 1/10, calm |
-| Minute 2 | Standing | 112 | 110/72 | 5/10 dizzy, shaky |
+| Minute 3 | Standing | 112 | 110/72 | 5/10 dizzy, shaky |
 | Minute 5 | Standing | 123 | 108/70 | 7/10 palpitations, fog |
 | Recovery | Lying | 82 | 114/72 | improving after 4 minutes |
 
@@ -240,7 +243,9 @@ For each episode, write:
 
 ## A simple home note template
 
-Use this when you want a structured note:
+The printable standing test log has a space for each reading, your symptoms, how the test ended and your questions: [US Letter PDF](/standing-test-log-letter.pdf) or [A4 PDF](/standing-test-log-a4.pdf). Read the safety box at the top first, and use your clinician's times if they gave you different ones.
+
+For your own notes, use this order:
 
 1. Setup: time, sleep, food, fluids, salt, meds, compression, illness, heat.
 2. Baseline: posture, HR, BP, symptoms.
