@@ -945,7 +945,7 @@ export const homePage = {
       },
       {
         label: 'EDS UK: What is EDS?',
-        href: 'https://www.ehlers-danlos.org/what-is-eds/',
+        href: 'https://ehlers-danlos.uk/who-we-are/what-is-eds-and-hsd/',
         body: 'Used as an additional EDS patient-education reference.',
       },
       {

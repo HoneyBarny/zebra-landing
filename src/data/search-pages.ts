@@ -41,7 +41,7 @@ export const trustedReferences = [
   },
   {
     label: 'EDS UK: What is EDS?',
-    href: 'https://www.ehlers-danlos.org/what-is-eds/',
+    href: 'https://ehlers-danlos.uk/who-we-are/what-is-eds-and-hsd/',
   },
   {
     label: 'CDC: Fibromyalgia',
