@@ -212,7 +212,6 @@ Lecture utile:
 
 - [Dysautonomia International aperçu POTS](https://www.dysautonomiainternational.org/page.php?ID=30)
 - [Cleveland Clinic aperçu POTS](https://my.clevelandclinic.org/health/diseases/16560-postural-orthostatic-tachycardia-syndrome-pots)
-- [The Ehlers-Danlos Society problèmes GI](https://www.ehlers-danlos.com/2014-physicians-conference/Pocinki.pdf)
 - [NIDDK symptômes et diagnostic de gastroparesie](https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis)
 - [Mayo Clinic allergie alimentaire](https://www.mayoclinic.org/diseases-conditions/food-allergy/symptoms-causes/syc-20355095)
 - [Mayo Clinic hypotension postprandiale](https://www.mayoclinic.org/diseases-conditions/low-blood-pressure/expert-answers/postprandial-hypotension/faq-20057722)

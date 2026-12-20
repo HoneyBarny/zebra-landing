@@ -225,9 +225,9 @@ export const knowledgeEntities: KnowledgeEntity[] = [
   {
     slug: 'eds',
     name: 'EDS',
-    summary: 'Ehlers-Danlos syndromes are 13 heritable connective tissue conditions, with joint hypermobility common across types. Zebra helps keep overlap symptoms in one timeline.',
+    summary: 'Ehlers-Danlos syndromes are a group of heritable connective tissue conditions, with joint hypermobility common across types. Zebra helps keep overlap symptoms in one timeline.',
     definition:
-      'The Ehlers-Danlos syndromes (EDS) are a group of 13 heritable connective tissue disorders, according to the Ehlers-Danlos Society and the 2017 international classification. Features seen across types include joint hypermobility, skin that stretches further than usual, and fragile tissue. A clinician makes the diagnosis. Zebra does not diagnose EDS. It helps you keep symptoms, flares and appointment notes in one timeline.',
+      'The Ehlers-Danlos syndromes (EDS) are a group of heritable connective tissue disorders, according to the Ehlers-Danlos Society. Features seen across types include joint hypermobility, skin that stretches further than usual, and fragile tissue. A clinician makes the diagnosis. Zebra does not diagnose EDS. It helps you keep symptoms, flares and appointment notes in one timeline.',
     entityType: 'condition',
     clusters: ['eds', 'symptom-tracking', 'appointment-preparation'],
     hubSection: 'definitions',
@@ -246,7 +246,7 @@ export const knowledgeEntities: KnowledgeEntity[] = [
     name: 'hEDS',
     summary: 'Hypermobile EDS causes widespread joint hypermobility, joint instability and chronic pain. There is no laboratory test for it yet.',
     definition:
-      'Hypermobile Ehlers-Danlos syndrome (hEDS) is a heritable connective tissue disorder that causes generalized joint hypermobility, joint instability and chronic pain, according to the Ehlers-Danlos Society. Its cause has not been identified, and there is no laboratory test for it. A clinician diagnoses it against clinical criteria. Zebra helps you keep pain, joint symptoms, flares and appointment notes together.',
+      'Hypermobile Ehlers-Danlos syndrome (hEDS) is a heritable connective tissue disorder that causes generalized joint hypermobility, joint instability and chronic pain, according to the Ehlers-Danlos Society. Its cause has not been identified, and there is no laboratory test for it. A clinician diagnoses it against clinical criteria. The name and criteria are under review in 2026 and 2027. Until new criteria are published, the current ones still apply. Zebra helps you keep pain, joint symptoms, flares and appointment notes together.',
     entityType: 'condition',
     clusters: ['eds', 'symptom-tracking', 'appointment-preparation'],
     hubSection: 'overlap',
