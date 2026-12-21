@@ -1,8 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { execFileSync } from 'node:child_process';
-import { stat } from 'node:fs/promises';
-import { join } from 'node:path';
 
 import { authorProfiles, categoryMeta, entityMetaBySlug, knowledgeEntities } from '../data/content-taxonomy';
 import { localeRoutes } from '../data/locales';
@@ -37,7 +35,8 @@ type SitemapAlternate = {
 
 type SitemapUrl = {
   route: string;
-  lastmod: string | Date;
+  // Left out of the sitemap when there is no date we can stand behind.
+  lastmod?: string | Date;
   alternates?: readonly SitemapAlternate[];
 };
 
@@ -60,33 +59,43 @@ function sitemapEntry({ route, lastmod, alternates = [] }: SitemapUrl) {
     '  <url>',
     `    <loc>${toAbsoluteUrl(route)}</loc>`,
     alternateLinks,
-    `    <lastmod>${toDateOnly(lastmod)}</lastmod>`,
+    lastmod ? `    <lastmod>${toDateOnly(lastmod)}</lastmod>` : '',
     '  </url>',
   ]
     .filter(Boolean)
     .join('\n');
 }
 
-async function getFileDate(...paths: string[]) {
-  // Use the last commit that touched these files. File times are no use on the
-  // deploy runner: a fresh checkout stamps every file with the deploy time.
+// The day a page's own content last changed, checked against git history.
+// Pages built from shared data files cannot be dated by those files: one edit
+// would re-date every page. Update the entry when you edit one of these pages.
+// A page without an entry gets no lastmod, which is better than a wrong one.
+const pageDates: Record<string, string> = {
+  '/': '2026-12-13',
+  '/doctor-report/': '2026-11-22',
+  '/zebra-vs-bearable/': '2026-11-22',
+  ...Object.fromEntries(
+    Object.values(localeRoutes).flatMap((localeRoute) =>
+      ['knowledge/', 'knowledge/eds/', 'knowledge/heds/'].map((page) => [`${localeRoute}${page}`, '2026-12-20']),
+    ),
+  ),
+};
+
+function getFileDate(path: string) {
+  // Only for a page whose content lives in its own file.
   try {
-    const committed = execFileSync('git', ['log', '-1', '--format=%cs', '--', ...paths], {
+    return execFileSync('git', ['log', '-1', '--format=%cs', '--', path], {
       cwd: process.cwd(),
       encoding: 'utf8',
-    }).trim();
-    if (committed) return committed;
+    }).trim() || undefined;
   } catch {
-    // No git history available: fall back to file times.
+    return undefined;
   }
+}
 
-  const stats = await Promise.all(paths.map((path) => stat(join(process.cwd(), path))));
-  const latest = stats.reduce(
-    (max, entry) => (entry.mtime > max ? entry.mtime : max),
-    stats[0].mtime,
-  );
-
-  return toDateOnly(latest);
+// A listing page changes when an article is added to it.
+function newestPublishedAt(articles: { data: { publishedAt?: string } }[]) {
+  return articles.map((article) => article.data.publishedAt).sort().at(-1);
 }
 
 export const GET: APIRoute = async () => {
@@ -104,70 +113,13 @@ export const GET: APIRoute = async () => {
     ]),
   );
 
-  const allArticleDates = indexableArticles.map(
-    (article) => article.data.updatedAt || article.data.publishedAt || article.data.scheduledAt,
-  );
-  const latestArticleDate = allArticleDates.sort().at(-1) ?? toDateOnly(new Date());
-
-  const staticRouteDates = new Map<string, string>([
-    [
-      '/',
-      await getFileDate(
-        'src/pages/index.astro',
-        'src/data/site-content.ts',
-      ),
-    ],
-    [
-      '/blog/',
-      latestArticleDate,
-    ],
-    [
-      '/knowledge/',
-      await getFileDate(
-        'src/pages/knowledge/index.astro',
-        'src/data/content-taxonomy.ts',
-      ),
-    ],
-    [
-      '/privacy/',
-      await getFileDate(
-        'src/pages/privacy.astro',
-        'src/data/site-content.ts',
-      ),
-    ],
-    [
-      '/terms/',
-      await getFileDate(
-        'src/pages/terms.astro',
-        'src/data/site-content.ts',
-      ),
-    ],
-    [
-      '/support/',
-      await getFileDate(
-        'src/pages/support.astro',
-        'src/data/site-content.ts',
-      ),
-    ],
-    [
-      '/authors/',
-      await getFileDate(
-        'src/pages/authors/index.astro',
-        'src/data/content-taxonomy.ts',
-      ),
-    ],
-  ]);
-
   const categoryRoutes = Object.values(categoryMeta)
     .filter((category) => articles.some((article) => article.data.categories.includes(category.name)))
     .map((category) => {
       const route = categoryUrl(category.slug);
-      const lastmod = articles
-        .filter((article) => !article.data.noindex)
-        .filter((article) => article.data.categories.includes(category.name))
-        .map((article) => article.data.updatedAt || article.data.publishedAt)
-        .sort()
-        .at(-1) ?? latestArticleDate;
+      const lastmod = newestPublishedAt(
+        articles.filter((article) => article.data.categories.includes(category.name)),
+      );
 
       return { route, lastmod };
     });
@@ -175,91 +127,78 @@ export const GET: APIRoute = async () => {
   const knowledgeRoutes = Object.values(entityMetaBySlug)
     .map((entity) => {
       const route = entityUrl(entity.slug);
-      const lastmod = articles
-        .filter((article) => !article.data.noindex)
-        .filter((article) =>
-          article.data.entities.some((articleEntity) => articleEntity.toLowerCase() === entity.name.toLowerCase()),
-        )
-        .map((article) => article.data.updatedAt || article.data.publishedAt || article.data.scheduledAt)
-        .sort()
-        .at(-1) ?? staticRouteDates.get('/knowledge/') ?? latestArticleDate;
-
-      return { route, lastmod, alternates: alternatesForPath(`/knowledge/${entity.slug}/`) };
+      return { route, lastmod: pageDates[route], alternates: alternatesForPath(`/knowledge/${entity.slug}/`) };
     });
 
-  const authorRoutes = Object.values(authorProfiles).map((author) => {
-    const route = authorUrl(author.slug);
-      const lastmod = articles
-        .filter((article) => !article.data.noindex)
-        .filter((article) => article.data.author === author.slug)
-        .map((article) => article.data.updatedAt || article.data.publishedAt)
-        .sort()
-      .at(-1) ?? latestArticleDate;
-
-    return { route, lastmod };
-  });
+  const authorRoutes = Object.values(authorProfiles).map((author) => ({ route: authorUrl(author.slug) }));
 
   const urls: SitemapUrl[] = [
     ...indexableRoutes.map((route) => ({
       route,
-      lastmod: staticRouteDates.get(route) ?? latestArticleDate,
+      lastmod: route === '/blog/' ? newestPublishedAt(articles) : pageDates[route],
       alternates: route === '/' ? localeAlternates : alternatesForPath(route),
     })),
-    { route: '/about/', lastmod: await getFileDate('src/pages/about.astro') },
-    { route: '/how-we-write-health-content/', lastmod: await getFileDate('src/pages/how-we-write-health-content.astro') },
+    { route: '/about/', lastmod: getFileDate('src/pages/about.astro') },
+    { route: '/how-we-write-health-content/', lastmod: getFileDate('src/pages/how-we-write-health-content.astro') },
     ...Object.values(localeRoutes)
       .filter((route) => route !== '/')
       .map((route) => ({
         route,
-        lastmod: staticRouteDates.get('/') ?? latestArticleDate,
+        lastmod: pageDates[route],
         alternates: localeAlternates,
       })),
     ...Object.values(localeRoutes)
       .filter((route) => route !== '/')
       .flatMap((localeRoute) =>
-        ['/blog/', '/knowledge/', '/privacy/', '/terms/', '/support/'].map((route) => ({
-          route: `${localeRoute}${route.replace(/^\//, '')}`,
-          lastmod: staticRouteDates.get(route) ?? latestArticleDate,
-          alternates: alternatesForPath(route),
-        })),
+        ['/blog/', '/knowledge/', '/privacy/', '/terms/', '/support/'].map((page) => {
+          const route = `${localeRoute}${page.replace(/^\//, '')}`;
+          const lastmod = page === '/blog/'
+            ? newestPublishedAt(localizedArticles.filter((article) => `/${article.data.locale}/` === localeRoute))
+            : pageDates[route];
+
+          return { route, lastmod, alternates: alternatesForPath(page) };
+        }),
       ),
     ...Object.values(localeRoutes)
       .filter((route) => route !== '/')
       .flatMap((localeRoute) =>
-        knowledgeEntities.map((entity) => ({
-          route: `${localeRoute}knowledge/${entity.slug}/`,
-          lastmod: staticRouteDates.get('/knowledge/') ?? latestArticleDate,
-          alternates: alternatesForPath(`/knowledge/${entity.slug}/`),
-        })),
+        knowledgeEntities.map((entity) => {
+          const route = `${localeRoute}knowledge/${entity.slug}/`;
+
+          return {
+            route,
+            lastmod: pageDates[route],
+            alternates: alternatesForPath(`/knowledge/${entity.slug}/`),
+          };
+        }),
       ),
     ...searchPageRoutes.map((route) => {
       const slug = route.replace(/^\/|\/$/g, '');
 
       return {
         route,
-        lastmod: staticRouteDates.get('/') ?? latestArticleDate,
+        lastmod: pageDates[route],
         alternates: alternatesForSearchPage(slug),
       };
     }),
     ...(['de-de', 'es-es', 'fr-fr'] as const satisfies readonly SearchLocale[]).flatMap((locale) =>
       localizedSearchPageSlugs.map((slug) => ({
         route: localizedSearchPageUrl(locale, slug),
-        lastmod: staticRouteDates.get('/') ?? latestArticleDate,
         alternates: alternatesForSearchPage(slug),
       })),
     ),
-    { route: '/authors/', lastmod: staticRouteDates.get('/authors/') ?? latestArticleDate },
+    { route: '/authors/' },
     ...authorRoutes,
     ...categoryRoutes,
     ...knowledgeRoutes,
     ...indexableArticles.map((article) => ({
       route: articleUrl(article.id),
-      lastmod: articleLastmodByRoute.get(articleUrl(article.id)) ?? latestArticleDate,
+      lastmod: articleLastmodByRoute.get(articleUrl(article.id)),
       alternates: alternatesForArticle(article.id),
     })),
     ...indexableLocalizedArticles.map((article) => ({
       route: localizedArticleUrl(article.data.locale as ArticleLocale, article.data.originalSlug),
-      lastmod: article.data.updatedAt || article.data.publishedAt || latestArticleDate,
+      lastmod: article.data.updatedAt || article.data.publishedAt,
       alternates: alternatesForArticle(article.data.originalSlug),
     })),
   ]
