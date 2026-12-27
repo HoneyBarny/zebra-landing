@@ -72,8 +72,8 @@ function sitemapEntry({ route, lastmod, alternates = [] }: SitemapUrl) {
 // A page without an entry gets no lastmod, which is better than a wrong one.
 const pageDates: Record<string, string> = {
   '/': '2026-12-13',
-  '/doctor-report/': '2026-11-22',
-  '/zebra-vs-bearable/': '2026-11-22',
+  '/doctor-report/': '2026-12-27',
+  '/zebra-vs-bearable/': '2026-12-27',
   ...Object.fromEntries(
     Object.values(localeRoutes).flatMap((localeRoute) =>
       ['knowledge/', 'knowledge/eds/', 'knowledge/heds/'].map((page) => [`${localeRoute}${page}`, '2026-12-20']),

@@ -6,7 +6,7 @@ description: "Learn how to track orthostatic hypotension symptoms at home with p
 excerpt: "A practical guide to recording standing-related blood pressure drops, symptoms, context, and recovery before a clinician visit."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -62,7 +62,7 @@ faq:
   - question: "Can home tracking diagnose orthostatic hypotension?"
     answer: "No. Home notes can help your clinician see a pattern, but diagnosis and treatment decisions need clinical evaluation."
   - question: "When should I stop a home standing check?"
-    answer: "Stop if you feel unsafe, faint, develop severe symptoms, or your clinician gave you stop rules. Sit or lie down and seek medical help for concerning symptoms."
+    answer: "Stop if you feel unsafe, faint, develop severe symptoms, or your clinician gave you stop rules. Sit or lie down. Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, or fainting with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery."
   - question: "Should I change medication, salt, or fluids based on home readings?"
     answer: "No. Do not change treatment based on home readings alone. Bring the pattern to your clinician and ask what changes are appropriate for you."
   - question: "Is orthostatic hypotension the same as POTS?"
@@ -89,7 +89,14 @@ Stop and sit or lie down if you feel:
 - confusion that feels unusual
 - symptoms that are severe or different from your usual pattern
 
-If symptoms are concerning, seek medical help. Tracking should never push you to continue standing when your body is telling you to stop.
+Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+
+Seek medical help for other symptoms that worry you. Tracking should never push you to continue standing when your body is telling you to stop.
 
 ## Record posture before the reading
 
@@ -243,7 +250,7 @@ No. Home notes can help your clinician see a pattern, but diagnosis and treatmen
 
 ### When should I stop a home standing check?
 
-Stop if you feel unsafe, faint, develop severe symptoms, or your clinician gave you stop rules. Sit or lie down and seek medical help for concerning symptoms.
+Stop if you feel unsafe, faint, develop severe symptoms, or your clinician gave you stop rules. Sit or lie down. Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, or fainting with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery.
 
 ### Should I change medication, salt, or fluids based on home readings?
 

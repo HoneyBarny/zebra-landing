@@ -6,7 +6,7 @@ description: "Learn how to track symptoms when POTS, EDS, and MCAS overlap, incl
 excerpt: "A practical tracking guide for people managing overlapping POTS, EDS or hEDS, and MCAS symptoms before appointments."
 author: "roman-bun"
 publishedAt: "2026-08-08"
-updatedAt: "2026-08-08"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-08"
 lastReviewed: "2026-08-08"
 featured: false
@@ -75,6 +75,14 @@ When [POTS](/knowledge/pots/), [EDS](/knowledge/eds/) or [hEDS](/knowledge/heds/
 This is why overlap tracking needs a different shape from a normal symptom diary. A list of symptoms can become too long to use. A better record shows what changed, what happened nearby, and what made daily life harder.
 
 Research and patient-education sources describe overlap among hypermobility, POTS or dysautonomia, and mast-cell-related symptoms, while also noting that diagnosis is complex and should stay with clinicians. The point of tracking is not to prove a diagnosis. The point is to bring a clearer story into care.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- signs of [anaphylaxis](https://medlineplus.gov/ency/article/000844.htm), such as trouble breathing, swelling of the face or tongue, or passing out
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. If you have an emergency plan or an epinephrine injector, use it as prescribed. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Start with the cluster, not every symptom
 

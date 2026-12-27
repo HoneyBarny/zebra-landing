@@ -6,7 +6,7 @@ description: "Learn how to track pre-syncope and dysautonomia episodes, includin
 excerpt: "A practical guide to tracking near-fainting, lightheadedness, and strange dysautonomia episodes without relying on memory."
 author: "roman-bun"
 publishedAt: "2026-08-08"
-updatedAt: "2026-08-08"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-08"
 lastReviewed: "2026-08-08"
 featured: false
@@ -64,7 +64,7 @@ faq:
   - question: "Should I track episodes that do not end in fainting?"
     answer: "Yes. Near-fainting episodes can still show a pattern, especially when they repeat with standing, heat, meals, showers, exertion, dehydration, or medication changes."
   - question: "When should I seek medical help for pre-syncope?"
-    answer: "Ask your clinician which symptoms are urgent for you. Seek urgent care for concerning symptoms such as chest pain, trouble breathing, injury, new neurologic symptoms, or episodes that feel different or severe."
+    answer: "Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, signs of a stroke, or fainting with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery. Get medical care for an injury or for episodes that are new, more frequent or different. Ask your clinician what else is urgent for you."
   - question: "Is Zebra medical advice?"
     answer: "No. Zebra helps organize patient-entered history for appointments. It does not diagnose, treat, or replace medical care."
 ---
@@ -74,6 +74,15 @@ Pre-syncope is the "I might faint" feeling that does not always become full [syn
 That is why tracking helps. A short note made soon after an episode can show your clinician what happened, what position you were in, what may have triggered it, how long recovery took, and how it affected your day.
 
 This is especially useful when symptoms overlap with [dysautonomia](/knowledge/dysautonomia/), [POTS](/knowledge/pots/), or [orthostatic intolerance](/knowledge/orthostatic-intolerance/). The goal is not to diagnose yourself. The goal is to make the pattern easier to review.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Track the warning signs first
 
@@ -162,7 +171,7 @@ Do not chase numbers during an unsafe episode. If you feel like you may faint, y
 
 ## Note safety details and red flags
 
-Some episodes need medical attention. Ask your clinician what should count as urgent for you.
+Some episodes need emergency care: see the list at the top of this guide. Ask your clinician what else should count as urgent for you.
 
 In your tracker, mark:
 
@@ -227,7 +236,7 @@ Yes. Near-fainting episodes can still show a pattern, especially when they repea
 
 ### When should I seek medical help for pre-syncope?
 
-Ask your clinician which symptoms are urgent for you. Seek urgent care for concerning symptoms such as chest pain, trouble breathing, injury, new neurologic symptoms, or episodes that feel different or severe.
+Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, signs of a stroke, or fainting with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery. Get medical care for an injury or for episodes that are new, more frequent or different. Ask your clinician what else is urgent for you.
 
 ### Is Zebra medical advice?
 

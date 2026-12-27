@@ -139,7 +139,7 @@ export const localizedSearchPages: Record<SearchLocale, Record<LocalizedSearchPa
         { label: 'Symptom-Checkliste für den Arzttermin', href: '/de-de/blog/doctor-appointment-symptom-checklist/' },
       ],
       faqs: [
-        { question: 'Kann ich einen PDF-Symptombericht exportieren?', answer: 'Ja. Der PDF-Export ist in Premium enthalten; die kostenlose Version enthält Kerntracking und 30 Tage Verlauf.' },
+        { question: 'Kann ich einen PDF-Symptombericht exportieren?', answer: 'Ja. Der PDF-Export ist in Premium enthalten; die kostenlose Version enthält Kerntracking, alle Ihre Einträge, den CSV-Export und die Auswertung der letzten 30 Tage.' },
         { question: 'Ist der Bericht ein medizinischer Befund?', answer: 'Nein. Er ist eine geordnete Zusammenfassung Ihrer selbst eingegebenen Daten, kein Bericht eines Arztes und keine Diagnose.' },
       ],
     }),
@@ -243,7 +243,7 @@ export const localizedSearchPages: Record<SearchLocale, Record<LocalizedSearchPa
       notFor: commonNotFor['es-es'],
       trust: commonReferences['es-es'],
       cta: 'Preparar tu primer informe',
-      faqs: [{ question: '¿Puedo exportar un PDF?', answer: 'Sí. El PDF está incluido en Premium; la versión gratuita incluye registro principal y 30 días de historial.' }],
+      faqs: [{ question: '¿Puedo exportar un PDF?', answer: 'Sí. El PDF está incluido en Premium; la versión gratuita incluye registro principal, todas tus entradas, exportación CSV y el análisis de los últimos 30 días.' }],
     }),
     'orthostatic-vitals-test': withSource('orthostatic-vitals-test', 'es-es', {
       title: 'Registro de constantes ortostáticas | Zebra',
@@ -330,7 +330,7 @@ export const localizedSearchPages: Record<SearchLocale, Record<LocalizedSearchPa
       notFor: commonNotFor['fr-fr'],
       trust: commonReferences['fr-fr'],
       cta: 'Préparer votre premier rapport',
-      faqs: [{ question: 'Puis-je exporter un PDF ?', answer: 'Oui. L’export PDF est inclus avec Premium ; la version gratuite inclut le suivi principal et 30 jours d’historique.' }],
+      faqs: [{ question: 'Puis-je exporter un PDF ?', answer: 'Oui. L’export PDF est inclus avec Premium ; la version gratuite inclut le suivi principal, toutes vos entrées, l’export CSV et l’analyse des 30 derniers jours.' }],
     }),
     'orthostatic-vitals-test': withSource('orthostatic-vitals-test', 'fr-fr', {
       title: 'Suivi des constantes orthostatiques | Zebra',

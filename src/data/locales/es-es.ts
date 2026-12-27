@@ -77,7 +77,7 @@ const faqItems = [
   {
     question: '¿Qué incluye Premium?',
     answer:
-      'La versión gratuita incluye el registro principal y 30 días de historial. Premium desbloquea vistas de historial más largas y la exportación del informe PDF.',
+      'La versión gratuita incluye el registro principal, todas tus entradas, la exportación CSV y el análisis de los últimos 30 días. Premium desbloquea vistas de historial más largas y la exportación del informe PDF.',
   },
 ] as const;
 
@@ -164,7 +164,7 @@ export const homePageEsEs = {
     intro:
       'Zebra mantiene el historial diario corto, estructurado y útil después. En un día difícil, registra solo el brote, síntoma, constante, sodio o niebla mental que importa.',
     items: [
-      { title: 'Brotes de POTS y disautonomía', body: 'Registra intensidad, duración, desencadenantes, recuperación y qué cambió para no reconstruir el brote de memoria después.' },
+      { title: 'Brotes de POTS y disautonomía', body: 'Registra intensidad, desencadenantes, impacto diario y qué cambió para no reconstruir el brote de memoria después.' },
       { title: 'Síntomas y niebla mental', body: 'Mantiene mareo, fatiga, dolor, palpitaciones, niebla mental, notas y síntomas solapados en un historial con fechas.' },
       { title: 'Constantes ortostáticas y frecuencia cardíaca', body: 'Guarda observaciones tumbada, de pie y de recuperación con frecuencia cardíaca y síntomas del mismo día.' },
       { title: 'Sodio e hidratación', body: 'Registra sodio, sal, agua e hidratación junto a síntomas, dejando las decisiones médicas sobre líquidos y sodio a tu equipo clínico.' },
@@ -353,7 +353,7 @@ export const homePageEsEs = {
       'Zebra te ayuda a convertir la semana antes de una cita en una historia más clara: qué cambió, qué se repitió, qué afectó la vida diaria y qué quieres preguntar mientras estás en la consulta.',
     checklistTitle: 'Qué capturar primero',
     checklist: [
-      { label: 'Brotes recientes', body: 'Registra gravedad, duración y qué cambió para que los peores días no desaparezcan cuando el brote pasa.' },
+      { label: 'Brotes recientes', body: 'Registra gravedad, impacto diario y qué cambió para que los peores días no desaparezcan cuando el brote pasa.' },
       { label: 'Síntomas principales', body: 'Elige los síntomas que más importan en vez de intentar documentar cada sensación perfectamente.' },
       { label: 'Cambios de medicamentos', body: 'Mantiene horarios, notas de dosis, efectos secundarios y preguntas junto al historial de síntomas.' },
       { label: 'Sal, agua y contexto', body: 'Registra hidratación y sal junto a síntomas cuando sean relevantes para tu plan de cuidado.' },
@@ -369,7 +369,7 @@ export const homePageEsEs = {
     ],
     samplePreview: {
       eyebrow: 'Informe de ejemplo',
-      title: 'Cómo puede verse una vista de cita de una página',
+      title: 'Cómo puede verse un resumen para la cita',
       meta: 'Solo ejemplo, con datos ficticios.',
       rows: [
         { label: 'Cambio principal', value: 'Más mareo y fatiga después de tareas cortas de pie' },
@@ -652,7 +652,7 @@ export const homePageEsEs = {
       'Landing page de Zebra, una app de iPhone para registrar síntomas de POTS, EDS, disautonomía y preparar citas médicas.',
     faqItems,
     offerDescriptions: {
-      free: 'Versión gratuita con funciones principales y 30 días de historial.',
+      free: 'Versión gratuita con funciones principales, todas tus entradas, exportación CSV y el análisis de los últimos 30 días.',
       monthly: 'Premium mensual desbloquea vistas de historial más largas y exportación de informe PDF.',
       annual: 'Premium anual desbloquea vistas de historial más largas y exportación de informe PDF.',
       lifetime: 'Premium lifetime desbloquea Premium con una compra única y sin renovación de suscripción.',

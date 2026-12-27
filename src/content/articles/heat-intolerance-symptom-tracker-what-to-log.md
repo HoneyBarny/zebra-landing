@@ -6,7 +6,7 @@ description: "Learn what to log in a heat intolerance symptom tracker for POTS, 
 excerpt: "A practical guide to tracking heat-triggered symptoms, warm rooms, hot showers, hydration, salt, heart rate, dizziness, sweating, cooling strategies, recovery, and doctor-ready summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-09-02"
+updatedAt: "2026-12-27"
 nextReview: "2027-03-02"
 lastReviewed: "2026-09-02"
 featured: false
@@ -77,6 +77,16 @@ faq:
 Heat can turn a manageable day into a symptom-heavy day for many people with [POTS](/knowledge/pots/), [dysautonomia](/knowledge/dysautonomia/), EDS or HSD overlap, Long COVID, ME/CFS, migraine, or chronic illness flares. A hot room, summer weather, a warm shower, standing in a line, public transit, cooking, exercise, or low fluids can all sit in the same timeline. If your legs also change color when upright, see the guide to [blood pooling and leg discoloration](/blog/blood-pooling-leg-discoloration-symptom-tracker/).
 
 A heat intolerance symptom tracker does not diagnose POTS, dysautonomia, heat illness, MCAS, EDS, or any other condition. It helps you bring a clearer pattern to a clinician: what the heat exposure was, what symptoms followed, what helped, how long recovery took, and what the episode changed in your day.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+- [signs of heatstroke](https://medlineplus.gov/ency/article/000056.htm), such as confusion, a seizure, slurred speech, passing out or a fever over 102°F (38.9°C)
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Start with the heat context
 

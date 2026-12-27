@@ -6,7 +6,7 @@ description: "Learn what to log during an MCAS-style flare or reaction, includin
 excerpt: "A practical guide to tracking flushing, hives, GI symptoms, dizziness, breathing symptoms, possible triggers, medication context, and recovery."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -61,7 +61,7 @@ faq:
   - question: "Should I treat possible triggers as proof?"
     answer: "No. Treat possible triggers as context. Food, heat, stress, fragrance, infection, medication changes, or exertion near an episode can be useful to discuss without proving cause."
   - question: "When should I seek emergency care?"
-    answer: "Seek emergency help for symptoms of anaphylaxis or severe reactions, such as trouble breathing, throat swelling, fainting, severe low blood pressure symptoms, or if your clinician has told you to use emergency medication."
+    answer: "Call 911 or your local emergency number for symptoms of anaphylaxis or severe reactions, such as trouble breathing, throat swelling, fainting, severe low blood pressure symptoms, or if your clinician has told you to use emergency medication."
   - question: "Is Zebra medical advice?"
     answer: "No. Zebra helps organize patient-entered history for appointments. It does not diagnose, treat, or replace medical care."
 ---
@@ -74,7 +74,7 @@ MCAS diagnosis is complex and should stay with clinicians. Tracking is for organ
 
 ## Start with safety first
 
-If you have symptoms of anaphylaxis or a severe reaction, follow your emergency plan, use prescribed emergency medication if directed, and seek emergency care.
+If you have symptoms of anaphylaxis or a severe reaction, follow your emergency plan, use prescribed emergency medication if directed, and call 911 or your local emergency number.
 
 Do not keep tracking instead of getting help for:
 
@@ -253,7 +253,7 @@ No. Treat possible triggers as context. Food, heat, stress, fragrance, infection
 
 ### When should I seek emergency care?
 
-Seek emergency help for symptoms of anaphylaxis or severe reactions, such as trouble breathing, throat swelling, fainting, severe low blood pressure symptoms, or if your clinician has told you to use emergency medication.
+Call 911 or your local emergency number for symptoms of anaphylaxis or severe reactions, such as trouble breathing, throat swelling, fainting, severe low blood pressure symptoms, or if your clinician has told you to use emergency medication.
 
 ### Is Zebra medical advice?
 

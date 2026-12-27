@@ -6,7 +6,7 @@ description: "Learn what to record during POTS home test notes: posture, timing,
 excerpt: "A practical guide to recording home orthostatic heart rate, blood pressure, symptoms, and context for POTS or orthostatic intolerance conversations."
 author: "roman-bun"
 publishedAt: "2026-08-08"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-08"
 lastReviewed: "2026-11-22"
 featured: false
@@ -62,7 +62,7 @@ faq:
   - question: "Can a home standing test diagnose POTS?"
     answer: "No. Home notes can support a clinician conversation, but POTS diagnosis requires clinical interpretation and ruling out other causes of tachycardia or orthostatic symptoms."
   - question: "When should I stop a home orthostatic check?"
-    answer: "Stop if you feel unsafe, faint, develop severe symptoms, or your clinician told you to stop under certain conditions. Sit or lie down and seek medical help when symptoms are concerning."
+    answer: "Stop if you feel unsafe, faint, develop severe symptoms, or your clinician told you to stop under certain conditions. Sit or lie down. Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, signs of a stroke, or fainting with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery. Seek medical help for other symptoms that worry you."
   - question: "Should I change salt, fluids, or medication based on home numbers?"
     answer: "No. Do not change treatment based on home readings alone. Use the notes to ask your clinician what changes are appropriate for you."
   - question: "Is Zebra medical advice?"
@@ -120,7 +120,14 @@ Stop and sit or lie down if you feel:
 - new neurologic symptoms
 - symptoms that feel unusual or severe for you
 
-Home tracking should never be more important than staying safe.
+Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+
+Seek medical help for other symptoms that worry you. Home tracking should never be more important than staying safe.
 
 ## Record the setup before the numbers
 
@@ -313,7 +320,7 @@ No. Home notes can support a clinician conversation, but POTS diagnosis requires
 
 ### When should I stop a home orthostatic check?
 
-Stop if you feel unsafe, faint, develop severe symptoms, or your clinician told you to stop under certain conditions. Sit or lie down and seek medical help when symptoms are concerning.
+Stop if you feel unsafe, faint, develop severe symptoms, or your clinician told you to stop under certain conditions. Sit or lie down. Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, signs of a stroke, or fainting with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery. Seek medical help for other symptoms that worry you.
 
 ### Should I change salt, fluids, or medication based on home numbers?
 

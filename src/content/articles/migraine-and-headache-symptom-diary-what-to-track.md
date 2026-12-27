@@ -6,7 +6,7 @@ description: "Learn what to track in a migraine and headache symptom diary, incl
 excerpt: "A practical guide to tracking migraine and headache days, symptoms, medication response, possible triggers, sleep, hydration, menstrual cycle context, and appointment-ready summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -110,7 +110,7 @@ Track whether you had:
 - tearing, stuffy nose, or eye redness
 - symptoms that changed with posture
 
-If a symptom is new, severe, unusual, or concerning, seek medical advice promptly. A diary is not a substitute for urgent care.
+**Do not wait to log these.** Call 911 or your local emergency number for a [headache](https://medlineplus.gov/ency/article/003024.htm) that is sudden and severe or explosive, or for [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm) such as a drooping face, a weak arm or slurred speech, even if you often get migraine. Get medical help right away for the worst headache you have ever had. For any other symptom that is new, severe or unusual for you, seek medical advice promptly.
 
 ## Track medication timing and response
 
@@ -187,7 +187,7 @@ Write down whether the headache changed your ability to:
 
 ## Know what changes deserve faster care
 
-Seek urgent medical help for sudden severe headache, new neurologic symptoms, fainting, confusion, fever with stiff neck, headache after head injury, headache with new vision loss, or any symptom your clinician has told you is urgent.
+Call 911 or your local emergency number for a sudden severe or explosive headache, or for a drooping face, a weak arm or slurred speech. Seek urgent medical help for the worst headache you have ever had, other new neurologic symptoms, fainting, confusion, fever with stiff neck, headache after head injury, headache with new vision loss, or any symptom your clinician has told you is urgent.
 
 Also ask for medical advice when headaches are new, changing, more frequent, triggered by exertion or coughing, worse with posture, or associated with unexplained vomiting.
 

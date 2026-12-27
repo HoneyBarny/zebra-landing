@@ -6,7 +6,7 @@ description: "Learn what to log in a menstrual cycle flare tracker, including pe
 excerpt: "A practical guide to tracking cycle-related flares, POTS symptoms, fibromyalgia pain, fatigue, brain fog, GI symptoms, medications, and appointment questions."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -67,7 +67,7 @@ faq:
   - question: "Can cycle tracking explain all symptom flares?"
     answer: "No. Cycle timing can be useful context, but symptoms can also change because of sleep, illness, stress, medication changes, hydration, activity, or another condition."
   - question: "When should I seek medical care for period-related symptoms?"
-    answer: "Seek medical care for heavy bleeding, severe or new pain, fainting, shortness of breath, chest pain, pregnancy concerns, symptoms that disrupt daily life, or severe mood symptoms such as feeling unsafe or suicidal."
+    answer: "If you feel suicidal or unsafe, get help now: in the US call or text 988, or call 911 or your local emergency number if you are in immediate danger. Call emergency services for sudden or severe chest pain or trouble breathing, or for fainting if you are or may be pregnant. Seek medical care for any other chest pain or trouble breathing, heavy bleeding, severe or new pain, fainting, pregnancy concerns, or symptoms that disrupt daily life."
   - question: "Is Zebra medical advice?"
     answer: "No. Zebra helps organize patient-entered history for appointments. It does not diagnose, treat, or replace medical care."
 ---
@@ -177,16 +177,24 @@ Do not start, stop, or change medication or hormonal treatment based on tracking
 
 ## Watch for symptoms that need care
 
+**If you have thoughts of self-harm or suicide, get help now.** In the US, call or text [988](https://988lifeline.org/get-help/) at any hour. Elsewhere, call your local crisis line. If you are in immediate danger, call 911 or your local emergency number.
+
+Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery, or any faint if you are or may be pregnant
+
 Seek medical care for symptoms such as:
 
 - very heavy bleeding
 - bleeding between periods that is new or concerning
 - severe or new pelvic pain
-- fainting
-- chest pain or trouble breathing
+- fainting without the emergency signs above
+- any other chest pain or trouble breathing
 - possible pregnancy concerns
 - symptoms that disrupt daily life
-- mood symptoms that feel unsafe, including thoughts of self-harm or suicide
+- low or anxious mood around your period that is hard to live with
 
 WHO notes that worrisome symptoms such as pain, heavy bleeding, depressed or anxious mood, and absent or infrequent menstruation are valid reasons to seek care. Your tracker should make it easier to ask for help, not convince you to wait.
 
@@ -264,7 +272,7 @@ No. Cycle timing can be useful context, but symptoms can also change because of 
 
 ### When should I seek medical care for period-related symptoms?
 
-Seek medical care for heavy bleeding, severe or new pain, fainting, shortness of breath, chest pain, pregnancy concerns, symptoms that disrupt daily life, or severe mood symptoms such as feeling unsafe or suicidal.
+If you feel suicidal or unsafe, get help now: in the US call or text 988, or call 911 or your local emergency number if you are in immediate danger. Call emergency services for sudden or severe chest pain or trouble breathing, or for fainting if you are or may be pregnant. Seek medical care for any other chest pain or trouble breathing, heavy bleeding, severe or new pain, fainting, pregnancy concerns, or symptoms that disrupt daily life.
 
 ### Is Zebra medical advice?
 

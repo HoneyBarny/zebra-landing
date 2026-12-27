@@ -6,7 +6,7 @@ description: "Learn what to log in a meal and GI symptom tracker for POTS, EDS, 
 excerpt: "A practical guide to tracking post-meal symptoms, nausea, bloating, reflux, bowel changes, heart rate, dizziness, hydration, salt, medication timing, and functional impact."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -76,6 +76,13 @@ faq:
 Meals can change symptoms for people with [POTS](/knowledge/pots/), [dysautonomia](/knowledge/dysautonomia/), [EDS](/knowledge/eds/), MCAS-type reactions, reflux, nausea, bowel changes, migraine, or fatigue. The tricky part is that the pattern is often not just "food." Timing, posture, hydration, salt, medication timing, heat, activity, stress, and flare state can all sit beside the meal.
 
 A meal and GI symptom tracker is not a diet plan and it cannot diagnose a food intolerance, allergy, gastroparesis, MCAS, IBS, POTS, EDS, or any other condition. It helps you bring a clearer timeline to the clinician who can evaluate what is happening.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- signs of [anaphylaxis](https://medlineplus.gov/ency/article/000844.htm), such as trouble breathing, swelling of the face or tongue, or passing out
+- [signs of bleeding in the gut](https://medlineplus.gov/ency/article/003133.htm): black, tarry stools, a lot of blood in your stool, vomit that is bloody or looks like coffee grounds, or severe abdominal pain with bleeding
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Start with meal timing and symptom timing
 

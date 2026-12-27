@@ -6,7 +6,7 @@ description: "Learn what to track for blood pooling, purple legs, foot discolora
 excerpt: "A practical guide to tracking blood pooling, leg or foot discoloration, swelling, heaviness, pain, standing time, posture, compression, hydration, salt, recovery, and appointment summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-09-02"
+updatedAt: "2026-12-27"
 nextReview: "2027-03-02"
 lastReviewed: "2026-09-02"
 featured: false
@@ -68,7 +68,7 @@ faq:
   - question: "Can a tracker diagnose blood pooling?"
     answer: "No. A tracker can organize patterns for medical review, but it cannot diagnose POTS, dysautonomia, vascular disease, Raynaud's, acrocyanosis, clotting problems, or other causes of discoloration."
   - question: "When is leg discoloration urgent?"
-    answer: "Seek urgent care for sudden one-sided swelling, severe pain, new shortness of breath, chest pain, a cold or pale limb, loss of pulse, new weakness, or symptoms your clinician has told you are urgent."
+    answer: "Call 911 or your local emergency number for leg pain and swelling with chest pain or shortness of breath, or for sudden or severe chest pain or trouble breathing. Seek urgent care for any other new chest pain or shortness of breath, sudden one-sided swelling, severe pain, a cold or pale limb, loss of pulse, new weakness, or symptoms your clinician has told you are urgent."
   - question: "Is Zebra medical advice?"
     answer: "No. Zebra helps organize patient-entered history for appointments. It does not diagnose, treat, or replace medical care."
 ---
@@ -140,7 +140,7 @@ Track whether you felt:
 - trouble standing still
 - needing to sit or move legs
 
-Also note whether the pattern is one-sided or both-sided. Sudden one-sided swelling or pain deserves prompt medical advice.
+Also note whether the pattern is one-sided or both-sided. Sudden swelling or pain in one leg needs urgent medical care, because it can be a blood clot.
 
 ## Keep Orthostatic Symptoms Nearby
 
@@ -206,12 +206,13 @@ Then add how long it took. "Improved in 5 minutes" and "took two hours to settle
 
 ## Know What Should Be Urgent
 
+**Call 911 or your local emergency number** if you have pain and swelling in a leg together with chest pain or shortness of breath, or if chest pain or trouble breathing is sudden or severe on its own. The [NHS](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/) treats leg swelling with these signs as an emergency, because a clot can travel to the lungs.
+
 Seek urgent medical care for:
 
 - sudden one-sided leg swelling
 - severe calf pain
-- chest pain
-- new shortness of breath
+- any other new chest pain or shortness of breath, even if it is mild
 - fainting with injury
 - a limb that is cold, pale, numb, or weak
 - loss of pulse
@@ -266,5 +267,5 @@ It does not diagnose blood pooling or circulation problems. It helps you bring c
 
 - Track color changes with standing time, posture, symptoms, compression, hydration, salt, and recovery.
 - Describe what you see without trying to label the diagnosis.
-- One-sided sudden swelling, severe pain, chest pain, shortness of breath, or a cold pale limb needs urgent care.
+- Leg swelling with chest pain or shortness of breath is an emergency: call 911 or your local emergency number. Any other new chest pain or shortness of breath, one-sided sudden swelling, severe pain, or a cold pale limb needs urgent care.
 - A short, consistent diary can make standing-related blood pooling patterns easier to discuss.

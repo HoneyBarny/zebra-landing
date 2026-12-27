@@ -6,7 +6,7 @@ description: "Learn what to log in a shower and bath symptom tracker for POTS, d
 excerpt: "A practical guide to tracking shower and bath symptoms, water temperature, standing time, sitting support, dizziness, heart rate, palpitations, nausea, sweating, recovery, and appointment summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -77,6 +77,15 @@ For some people with [POTS](/knowledge/pots/), [dysautonomia](/knowledge/dysauto
 
 A shower symptom tracker does not diagnose POTS, dysautonomia, heat illness, medication side effects, anxiety, or any other condition. It helps you bring a clearer daily-life pattern to a clinician: what kind of shower or bath triggered symptoms, what happened, what helped, and how long recovery took.
 
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
+
 ## Start With The Shower Context
 
 You do not need a perfect bathroom log. Start with the details most likely to explain why one shower was easier or harder than another.
@@ -140,8 +149,6 @@ Track whether you noticed:
 - weakness
 - brain fog
 - fatigue
-
-If a symptom feels new, severe, one-sided, or different from your usual pattern, follow your clinician's advice about urgent care.
 
 ## Add Heart Rate Or Blood Pressure Only If It Is Safe
 

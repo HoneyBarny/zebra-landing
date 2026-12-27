@@ -6,7 +6,7 @@ description: "Learn what to log in an exercise intolerance symptom tracker for P
 excerpt: "A practical guide to tracking exercise intolerance, activity type, position, duration, intensity, heart rate, dizziness, fatigue, delayed worsening, recovery, and appointment summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -76,6 +76,15 @@ faq:
 Exercise intolerance can mean very different things for different people with [POTS](/knowledge/pots/), [dysautonomia](/knowledge/dysautonomia/), [orthostatic intolerance](/knowledge/orthostatic-intolerance/), Long COVID, ME/CFS, EDS or HSD overlap, migraine, or chronic illness. For one person, it may be dizziness after a short walk. For another, it may be an elevated heart rate that does not settle, heavy legs after stairs, symptoms after physical therapy, or fatigue that arrives later.
 
 An exercise intolerance symptom tracker does not diagnose POTS, dysautonomia, Long COVID, ME/CFS, heart disease, lung disease, anemia, medication effects, or any other condition. It helps you bring a clearer exertion pattern to a clinician who can evaluate it and guide activity safely.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Start With The Activity
 
@@ -150,8 +159,6 @@ Track symptoms such as:
 - weakness
 - [brain fog](/knowledge/brain-fog/)
 - [fatigue](/knowledge/fatigue/)
-
-If symptoms are severe, new, one-sided, or different from your usual pattern, follow your clinician's guidance about urgent care.
 
 ## Add Heart Rate Or Blood Pressure Only If It Is Already Part Of Your Plan
 

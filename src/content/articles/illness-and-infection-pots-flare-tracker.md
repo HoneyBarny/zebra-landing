@@ -6,7 +6,7 @@ description: "Learn what to log when illness or infection worsens POTS or dysaut
 excerpt: "A practical guide to tracking sick-day POTS flares, infection symptoms, fever, hydration, salt, medication timing, heart rate, dizziness, fatigue, recovery, and doctor-ready summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -77,6 +77,16 @@ faq:
 For some people with [POTS](/knowledge/pots/), [dysautonomia](/knowledge/dysautonomia/), [orthostatic intolerance](/knowledge/orthostatic-intolerance/), Long COVID, EDS or HSD overlap, ME/CFS, migraine, or chronic illness, a cold, stomach bug, fever, COVID, flu, sinus infection, urinary symptoms, or another illness can make the usual symptom pattern harder to read.
 
 An illness and infection flare tracker does not diagnose an infection, POTS, dysautonomia, dehydration, medication effects, or any other condition. It helps you bring clearer context to a clinician: what illness symptoms were present, what changed in your usual baseline, what helped, and how long recovery took.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+- confusion, a seizure, passing out or a fever over 102°F (38.8°C) when you are [dehydrated](https://medlineplus.gov/ency/article/000982.htm)
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Start With The Illness Context
 
@@ -157,8 +167,6 @@ Track:
 - weakness
 - [brain fog](/knowledge/brain-fog/)
 - [fatigue](/knowledge/fatigue/)
-
-If symptoms are severe, new, one-sided, or different from your usual pattern, follow your clinician's guidance about urgent care.
 
 ## Record Recovery And Functional Impact
 

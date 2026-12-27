@@ -6,7 +6,7 @@ description: "Learn how to describe fibromyalgia pain to a doctor: location, fee
 excerpt: "A practical guide to putting fibromyalgia pain into clear words for an appointment, without guessing a diagnosis or a treatment."
 author: "roman-bun"
 publishedAt: "2026-10-31"
-updatedAt: "2026-10-31"
+updatedAt: "2026-12-27"
 nextReview: "2027-04-30"
 lastReviewed: "2026-10-31"
 featured: false
@@ -21,7 +21,7 @@ heroImage: "/screenshots/appointment-preparation.png"
 heroImageAlt: "Zebra appointment preparation screen with notes for a doctor visit."
 ctaLabel: "Download Zebra"
 ctaHref: "https://apps.apple.com/us/app/zebra-symptom-tracker/id6768839130"
-ctaNote: "Use Zebra to record pain location, intensity and daily impact in one short entry, and bring a one-page summary to your appointment."
+ctaNote: "Use Zebra to track pain intensity and daily impact in one short entry, add the location in your notes, and bring a 30-day PDF report (Premium) to your appointment."
 categories:
   - "Fibromyalgia"
   - "Appointment Preparation"
@@ -112,7 +112,7 @@ If you track your pain between visits, a short, consistent entry is enough. Miss
 
 ## What this does not do
 
-A pain description does not prove a diagnosis, measure pain objectively, or tell anyone what treatment to use. Fibromyalgia is assessed by a clinician, who considers your history, examination and other causes. Seek urgent care for sudden severe pain, new weakness or numbness, chest pain, trouble breathing, or any symptom that feels like an emergency.
+A pain description does not prove a diagnosis, measure pain objectively, or tell anyone what treatment to use. Fibromyalgia is assessed by a clinician, who considers your history, examination and other causes. Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, sudden weakness or numbness, or any symptom that feels like an emergency. Seek urgent care for other chest pain, trouble breathing, sudden severe pain, or new weakness or numbness.
 
 ## Source context
 
@@ -124,7 +124,7 @@ Helpful background from public health sources:
 
 ## Where Zebra fits
 
-Zebra lets you record pain location, intensity and daily impact in one short entry, so you have the words ready when you need them. Before an appointment, the [appointment prep checklist](/appointment-prep-checklist/) can help you turn the notes into a short visit plan. The [doctor report](/doctor-report/) gives your clinician a dated summary.
+Zebra lets you track pain intensity and daily impact in one short entry, and add the location in your notes, so you have the words ready when you need them. Before an appointment, the [appointment prep checklist](/appointment-prep-checklist/) can help you turn the notes into a short visit plan. The [doctor report](/doctor-report/) gives your clinician a dated summary.
 
 Zebra does not interpret your pain or diagnose fibromyalgia. It helps you bring a clearer account to the person who can.
 

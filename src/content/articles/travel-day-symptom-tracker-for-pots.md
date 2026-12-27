@@ -6,7 +6,7 @@ description: "Learn what to log in a travel day symptom tracker for POTS, dysaut
 excerpt: "A practical guide to tracking POTS symptoms during flights, car rides, terminals, lines, missed meals, hydration changes, salt, compression, medication timing, fatigue, recovery, and travel planning."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -80,6 +80,15 @@ A flight, road trip, train ride, long appointment day, airport transfer, hotel c
 
 A travel day symptom tracker does not diagnose POTS, dysautonomia, dehydration, blood clots, medication effects, anxiety, infection, or any other condition. It helps you bring a clearer travel pattern to your clinician: what happened before, during, and after the trip.
 
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. After a long trip, sudden sharp chest pain with shortness of breath can be a blood clot, especially if one leg is more swollen than the other. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
+
 ## Start With The Travel Context
 
 Travel notes should begin with the shape of the day.
@@ -146,8 +155,6 @@ Track whether you noticed:
 - [brain fog](/knowledge/brain-fog/)
 - [fatigue](/knowledge/fatigue/)
 - post-travel crash
-
-If symptoms are severe, new, one-sided, associated with chest pain or severe shortness of breath, or different from your usual pattern, follow your clinician's guidance about urgent care.
 
 ## Add Hydration, Salt, Compression, And Medication Context
 

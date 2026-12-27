@@ -6,7 +6,7 @@ description: "Learn what to log when standing in line triggers POTS or dysautono
 excerpt: "A practical guide to tracking symptoms while standing in line, shopping, waiting, commuting, hydration, salt, compression, heart rate, dizziness, palpitations, recovery, and doctor-ready summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -75,6 +75,15 @@ faq:
 For many people with [POTS](/knowledge/pots/), [dysautonomia](/knowledge/dysautonomia/), [orthostatic intolerance](/knowledge/orthostatic-intolerance/), Long COVID, EDS or HSD overlap, ME/CFS, or chronic illness, standing still can be harder than walking. A checkout line, pharmacy wait, bus stop, concert queue, security line, school hallway, kitchen counter, or clinic waiting room can bring dizziness, racing heart, nausea, shakiness, heavy legs, brain fog, sweating, [blood pooling and leg discoloration](/blog/blood-pooling-leg-discoloration-symptom-tracker/), or near-fainting.
 
 A standing-in-line symptom tracker does not diagnose POTS, dysautonomia, low blood pressure, dehydration, anxiety, or any other condition. It helps you bring a clearer prolonged-standing pattern to a clinician: what the standing situation was, how long it lasted, what symptoms appeared, what helped, and what changed in your day.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Start With The Standing Situation
 

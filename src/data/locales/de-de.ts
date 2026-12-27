@@ -77,7 +77,7 @@ const faqItems = [
   {
     question: 'Was enthält Premium?',
     answer:
-      'Die kostenlose Version enthält die wichtigsten Tracking-Funktionen und 30 Tage Verlauf. Premium schaltet längere Verlaufsansichten und den PDF-Export für Arztberichte frei.',
+      'Die kostenlose Version enthält die wichtigsten Tracking-Funktionen, alle Ihre Einträge, den CSV-Export und die Auswertung der letzten 30 Tage. Premium schaltet längere Verlaufsansichten und den PDF-Export für Arztberichte frei.',
   },
 ] as const;
 
@@ -164,7 +164,7 @@ export const homePageDeDe = {
     intro:
       'Zebra hält den täglichen Verlauf kurz, strukturiert und später nutzbar. An schweren Tagen erfassen Sie nur den Schub, das Symptom, den Vitalwert, Salz/Natrium oder Brain Fog, der wichtig ist.',
     items: [
-      { title: 'POTS- und Dysautonomie-Schübe', body: 'Erfassen Sie Stärke, Dauer, Auslöser, Erholung und Veränderungen, damit ein Schub später nicht aus dem Gedächtnis rekonstruiert werden muss.' },
+      { title: 'POTS- und Dysautonomie-Schübe', body: 'Erfassen Sie Stärke, Auslöser, Auswirkungen auf den Alltag und Veränderungen, damit ein Schub später nicht aus dem Gedächtnis rekonstruiert werden muss.' },
       { title: 'Symptome und Brain Fog', body: 'Halten Sie Schwindel, Fatigue, Schmerz, Herzklopfen, Brain Fog, Notizen und überschneidende Symptome in einem datierten Verlauf.' },
       { title: 'Orthostatische Vitalwerte und Herzfrequenz', body: 'Speichern Sie Beobachtungen im Liegen, Stehen und in der Erholung mit Herzfrequenz-Kontext und Symptomen desselben Tages.' },
       { title: 'Salz/Natrium und Hydration', body: 'Erfassen Sie Salz, Natrium, Wasser und Hydration neben Symptomen, während medizinische Entscheidungen bei Ihrem Behandlungsteam bleiben.' },
@@ -353,7 +353,7 @@ export const homePageDeDe = {
       'Zebra hilft, die Woche vor einem Termin in eine klarere Geschichte zu verwandeln: was sich verändert hat, was wiederkam, was den Alltag beeinflusst hat und was Sie im Termin fragen möchten.',
     checklistTitle: 'Was zuerst erfasst werden sollte',
     checklist: [
-      { label: 'Aktuelle Schübe', body: 'Erfassen Sie Schwere, Dauer und Veränderungen, damit die schlechten Tage nicht verschwinden, sobald der Schub vorbei ist.' },
+      { label: 'Aktuelle Schübe', body: 'Erfassen Sie Schwere, Auswirkungen auf den Alltag und Veränderungen, damit die schlechten Tage nicht verschwinden, sobald der Schub vorbei ist.' },
       { label: 'Wichtigste Symptome', body: 'Wählen Sie die Symptome, die am meisten zählen, statt jede Empfindung perfekt dokumentieren zu wollen.' },
       { label: 'Medikamentenänderungen', body: 'Halten Sie Timing, Dosisnotizen, Nebenwirkungen und Fragen neben dem Symptomverlauf fest.' },
       { label: 'Salz, Wasser und Kontext', body: 'Erfassen Sie Hydration und Salz neben Symptomen, wenn sie für Ihren Behandlungsplan relevant sind.' },
@@ -369,7 +369,7 @@ export const homePageDeDe = {
     ],
     samplePreview: {
       eyebrow: 'Beispielbericht',
-      title: 'So kann eine einseitige Terminansicht aussehen',
+      title: 'So kann eine Zusammenfassung für den Termin aussehen',
       meta: 'Nur Beispiel, mit fiktiven Patientendaten.',
       rows: [
         { label: 'Hauptveränderung', value: 'Mehr Schwindel und Fatigue nach kurzen Aufgaben im Stehen' },
@@ -681,7 +681,7 @@ export const homePageDeDe = {
       'Landingpage für Zebra, einen iPhone-Symptomtracker für POTS, EDS, Dysautonomie und Terminvorbereitung.',
     faqItems,
     offerDescriptions: {
-      free: 'Kostenlose Tracking-Version mit Kernfunktionen und 30 Tagen Verlauf.',
+      free: 'Kostenlose Version mit Kernfunktionen, allen Einträgen, CSV-Export und der Auswertung der letzten 30 Tage.',
       monthly: 'Monatliches Premium schaltet längere Verlaufsansichten und PDF-Export für Arztberichte frei.',
       annual: 'Jährliches Premium schaltet längere Verlaufsansichten und PDF-Export für Arztberichte frei.',
       lifetime: 'Lifetime Premium schaltet Premium mit einem einmaligen Kauf ohne Abo-Verlängerung frei.',
