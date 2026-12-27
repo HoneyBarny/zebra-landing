@@ -51,7 +51,7 @@ export const GET: APIRoute = () => {
 - Zebra is available for iPhone on the Apple App Store.
 - Zebra is built for patient-entered symptom tracking and appointment preparation.
 - Zebra supports daily flare tracking, symptoms, medications, salt, water, triggers, notes, orthostatic vitals, HealthKit heart-rate support for the orthostatic flow, local reminders, and Premium PDF report export.
-- Free includes core tracking features and 30 days of history.
+- Free includes core tracking features, every entry the user makes, CSV export, and the last 30 days in Understand. No entry is deleted or hidden after 30 days.
 - Premium includes longer history views, doctor-ready PDF report export, pattern comparison, and insight history. Prices: $4.99 per month, $39.99 per year, or $59.99 once (lifetime, no renewal). The monthly and annual plans offer a 7-day free trial to eligible new subscribers; the lifetime purchase has no trial.
 - Zebra does not require a Zebra account or run a separate Zebra health-data server.
 - Sample doctor report PDF: ${toAbsoluteUrl('/sample-doctor-report.pdf')} (fake patient data for preview only)

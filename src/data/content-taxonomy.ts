@@ -294,7 +294,7 @@ export const knowledgeEntities: KnowledgeEntity[] = [
     name: 'MCAS',
     summary: 'Episodes in which mast cells release chemicals that cause symptoms such as flushing, hives, itching, headaches or stomach problems.',
     definition:
-      'Mast cell activation syndrome (MCAS) describes repeated episodes in which mast cells release chemicals, called mediators, that cause symptoms such as flushing, itching, hives, headaches, digestive problems and sometimes low blood pressure, according to The Mast Cell Disease Society. For a diagnosis, symptoms have to involve two or more organ systems at the same time, keep happening, and not be explained by another condition. A clinician makes the diagnosis. Zebra helps you record each episode with its timing and possible triggers.',
+      'Mast cell activation syndrome (MCAS) describes repeated episodes in which mast cells release chemicals, called mediators, that cause symptoms such as flushing, itching, hives, headaches, digestive problems and sometimes low blood pressure, according to The Mast Cell Disease Society. For a diagnosis, symptoms have to involve two or more organ systems at the same time, keep happening, and not be explained by another condition. The American Academy of Allergy, Asthma & Immunology also lists raised mast cell mediators in lab tests during an episode, and symptoms that improve with treatment. A clinician makes the diagnosis. Call 911 or your local emergency number for signs of anaphylaxis, such as trouble breathing, swelling of the face or tongue, or passing out. Zebra helps you record each episode with its timing and possible triggers.',
     entityType: 'condition',
     clusters: ['dysautonomia', 'symptom-tracking'],
     hubSection: 'overlap',
@@ -329,7 +329,7 @@ export const knowledgeEntities: KnowledgeEntity[] = [
     name: 'Dizziness',
     summary: 'A word for two symptoms: lightheadedness or vertigo.',
     definition:
-      'Dizziness usually describes one of two symptoms, according to MedlinePlus: lightheadedness, a feeling that you might faint, or vertigo, a feeling that you or the room are spinning. Noting which one, and your position when it starts, helps a clinician. Zebra helps you record it with position and timing.',
+      'Dizziness usually describes one of two symptoms, according to MedlinePlus: lightheadedness, a feeling that you might faint, or vertigo, a feeling that you or the room are spinning. Noting which one, and your position when it starts, helps a clinician. In Zebra you can track it that day and add your position in the notes.',
     entityType: 'symptom',
     clusters: ['pots', 'dysautonomia', 'long-covid', 'symptom-tracking'],
     hubSection: 'symptoms',
@@ -341,7 +341,7 @@ export const knowledgeEntities: KnowledgeEntity[] = [
     name: 'Lightheadedness',
     summary: 'A feeling that you might faint.',
     definition:
-      'Lightheadedness is a feeling that you might faint, according to MedlinePlus. It is different from vertigo, the feeling of spinning. In orthostatic conditions it often starts on standing. Zebra helps you record when it happens and what position you were in.',
+      'Lightheadedness is a feeling that you might faint, according to MedlinePlus. It is different from vertigo, the feeling of spinning. In orthostatic conditions it often starts on standing. In Zebra you can track the day it happens and add your position in the notes.',
     entityType: 'symptom',
     clusters: ['pots', 'dysautonomia', 'long-covid', 'symptom-tracking'],
     hubSection: 'symptoms',
@@ -374,7 +374,7 @@ export const knowledgeEntities: KnowledgeEntity[] = [
     name: 'Palpitations',
     summary: 'Heartbeats that feel pounding, fluttering or irregular.',
     definition:
-      'Heart palpitations can feel like pounding, flip-flopping or the wrong number of heartbeats, according to Cleveland Clinic. They usually last a few seconds or minutes. Zebra helps you record when they happen, your position and what you were doing.',
+      'Heart palpitations can feel like pounding, flip-flopping or the wrong number of heartbeats, according to Cleveland Clinic. They usually last a few seconds or minutes. MedlinePlus says to call 911 or your local emergency number if you also lose alertness or consciousness, or have chest pain, shortness of breath, unusual sweating, dizziness or lightheadedness. In Zebra you can track the day they happen and add your position and what you were doing in the notes.',
     entityType: 'symptom',
     clusters: ['pots', 'dysautonomia', 'symptom-tracking', 'appointment-preparation'],
     hubSection: 'symptoms',
@@ -407,7 +407,7 @@ export const knowledgeEntities: KnowledgeEntity[] = [
     name: 'Orthostatic Intolerance',
     summary: 'Symptoms that start when you sit up or stand and often ease when you lie down. Recording position helps.',
     definition:
-      'Orthostatic intolerance describes symptoms that start when you stand up or stand for a long time and often ease when you lie down, such as dizziness, palpitations or weakness. It is not the same as POTS or a drop in blood pressure, although they can occur together. A clinician makes the assessment. Zebra helps you record the symptoms with position, timing and context.',
+      'Orthostatic intolerance describes symptoms that start when you stand up or stand for a long time and often ease when you lie down, such as dizziness, palpitations or weakness. It is not the same as POTS or a drop in blood pressure, although they can occur together. A clinician makes the assessment. Zebra helps you track the symptoms with context, and its guided test records lying and standing readings.',
     entityType: 'condition',
     clusters: ['pots', 'dysautonomia', 'long-covid', 'symptom-tracking'],
     hubSection: 'testing',

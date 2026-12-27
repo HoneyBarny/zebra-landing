@@ -72,7 +72,7 @@ const faqItems = [
   {
     question: 'Que comprend Premium ?',
     answer:
-      'La version gratuite inclut le suivi principal et 30 jours d\'historique. Premium débloque des vues d\'historique plus longues et l\'export PDF du rapport médical.',
+      'La version gratuite inclut le suivi principal, toutes vos entrées, l\'export CSV et l\'analyse des 30 derniers jours. Premium débloque des vues d\'historique plus longues et l\'export PDF du rapport médical.',
   },
 ] as const;
 
@@ -159,7 +159,7 @@ export const homePageFrFr = {
     intro:
       'Zebra garde l\'historique quotidien court, structure et utile plus tard. Un jour difficile, suivez seulement la poussée, le symptôme, la constante, le sel ou le brouillard mental qui compte.',
     items: [
-      { title: 'Poussées de POTS et de dysautonomie', body: 'Suivez l\'intensité, la durée, les déclencheurs, la récupération et ce qui a changé pour ne pas devoir reconstruire la poussée de mémoire plus tard.' },
+      { title: 'Poussées de POTS et de dysautonomie', body: 'Suivez l\'intensité, les déclencheurs, l\'impact au quotidien et ce qui a changé pour ne pas devoir reconstruire la poussée de mémoire plus tard.' },
       { title: 'Symptômes et brouillard mental', body: 'Gardez vertiges, fatigue, douleur, palpitations, brouillard mental, notes et symptômes qui se chevauchent dans un historique date.' },
       { title: 'Constantes orthostatiques et fréquence cardiaque', body: 'Enregistrez les observations allongée, debout et en récupération avec le contexte de fréquence cardiaque et les symptômes du même jour.' },
       { title: 'Sel et hydratation', body: 'Suivez sel, sodium, eau et hydratation à côté des symptômes, en laissant les décisions médicales sur les liquides et le sel à votre équipe soignante.' },
@@ -348,7 +348,7 @@ export const homePageFrFr = {
       'Zebra vous aide à transformer la semaine avant un rendez-vous en histoire plus claire: ce qui a changé, ce qui s\'est répété, ce qui a affecté la vie quotidienne et ce que vous voulez demander pendant la consultation.',
     checklistTitle: 'Ce qu\'il faut capturer en premier',
     checklist: [
-      { label: 'Poussées récentes', body: 'Suivez l\'intensité, la durée et ce qui a changé pour que les pires jours ne disparaissent pas une fois la poussée passée.' },
+      { label: 'Poussées récentes', body: 'Suivez l\'intensité, l\'impact au quotidien et ce qui a changé pour que les pires jours ne disparaissent pas une fois la poussée passée.' },
       { label: 'Symptômes principaux', body: 'Choisissez les symptômes qui comptent le plus au lieu d\'essayer de tout documenter parfaitement.' },
       { label: 'Changements de médicaments', body: 'Gardez horaires, doses, effets secondaires et questions à côté de l\'historique des symptômes.' },
       { label: 'Sel, eau et contexte', body: 'Suivez hydratation et sel à côté des symptômes quand ils sont pertinents pour votre plan de soins.' },
@@ -364,7 +364,7 @@ export const homePageFrFr = {
     ],
     samplePreview: {
       eyebrow: 'Rapport exemple',
-      title: 'À quoi peut ressembler une vue de rendez-vous en une page',
+      title: 'À quoi peut ressembler un résumé pour le rendez-vous',
       meta: 'Exemple uniquement, avec données fictives.',
       rows: [
         { label: 'Changement principal', value: 'Plus de vertiges et de fatigue après de courtes tâches debout' },
@@ -647,7 +647,7 @@ export const homePageFrFr = {
       'Landing page pour Zebra, une app iPhone de suivi des symptômes pour le POTS, le SED, la dysautonomie et la préparation de rendez-vous.',
     faqItems,
     offerDescriptions: {
-      free: 'Version gratuite avec les fonctions principales et 30 jours d\'historique.',
+      free: 'Version gratuite avec les fonctions principales, toutes vos entrées, l\'export CSV et l\'analyse des 30 derniers jours.',
       monthly: 'Premium mensuel débloque des vues d\'historique plus longues et l\'export PDF du rapport médical.',
       annual: 'Premium annuel débloque des vues d\'historique plus longues et l\'export PDF du rapport médical.',
       lifetime: 'Premium lifetime débloque Premium avec un achat unique et sans renouvellement d\'abonnement.',

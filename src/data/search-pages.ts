@@ -86,7 +86,7 @@ const defaultFaqs = [
 ] as const;
 
 const commonTracks = [
-  'Daily flares, severity, duration, and notes',
+  'Daily flares, severity, and notes',
   'Symptoms, triggers, notes, and appointment context',
   'Medications, salt, water, and questions to bring up',
   'Orthostatic vitals with lying, standing, and recovery observations',
@@ -157,7 +157,7 @@ export const searchPages: SearchPage[] = [
     ],
     tracksTitle: 'What to organize before the visit',
     tracks: [
-      'Recent flares: severity, duration, and what changed',
+      'Recent flares: severity, daily impact, and what changed',
       'Top symptoms: the few symptoms you most need to explain',
       'Medication changes: timing, dose notes, side effects, and questions',
       'Salt and water context when relevant to your care plan',
@@ -530,11 +530,11 @@ export const searchPages: SearchPage[] = [
     lastReviewed: 'September 1, 2026',
     title: 'Flare Tracker App for Chronic Illness | Zebra',
     description:
-      'Track chronic illness flares, severity, symptoms, triggers, medications, notes, and doctor-ready reports in under 60 seconds.',
+      'Track chronic illness flares, severity, symptoms, triggers, medications, and notes with a one-tap check-in, then create a doctor-ready report.',
     eyebrow: 'Flare tracker',
     h1: 'A flare tracker for symptoms, triggers, and hard days.',
     directAnswer:
-      'Zebra is an iPhone flare tracker that helps people quickly track severity, duration, symptoms, medications, triggers, and notes, then use that history for a doctor report.',
+      'Zebra is an iPhone flare tracker that helps people quickly track severity, symptoms, medications, triggers, and notes, then use that history for a doctor report.',
     summary: [
       'A flare tracker only works if it is usable during the flare. Zebra keeps the check-in short so a dizzy, exhausted, foggy, or painful day can still be captured.',
       'Later, those short check-ins become a clearer timeline for appointments.',
@@ -572,7 +572,7 @@ export const searchPages: SearchPage[] = [
       {
         question: 'What can I record during a flare?',
         answer:
-          'You can record severity, symptoms, duration, triggers or surrounding context, medications, function changes, and notes, then review the history later.',
+          'You can record severity, symptoms, triggers or surrounding context, medications, function changes, and notes, then review the history later.',
       },
       {
         question: 'Does Zebra predict flares?',
@@ -681,7 +681,7 @@ export const searchPages: SearchPage[] = [
       {
         question: 'Which is cheaper?',
         answer:
-          'Bearable’s FAQ lists Premium at $34.99 and says it is often discounted. Zebra Premium is $39.99 a year or $4.99 a month with a 7-day free trial, or $59.99 once. Both have free plans; both keep data older than 30 days for paid users.',
+          'Bearable’s FAQ lists Premium at $34.99 and says it is often discounted. Zebra Premium is $39.99 a year or $4.99 a month with a 7-day free trial, or $59.99 once. Both have free plans. Zebra’s free plan keeps every entry and exports them as CSV; Premium adds the 90-day and 6-month views and the PDF report.',
       },
       {
         question: 'Should I switch if Bearable already works for me?',
@@ -834,7 +834,7 @@ export const searchPages: SearchPage[] = [
     whyTitle: 'The real decision',
     why: [
       'Do you want to maintain formulas and columns during a flare?',
-      'Do you need phone-first tracking that takes under 60 seconds?',
+      'Do you need phone-first tracking that still works on a bad day?',
       'Do you want the report to be ready without formatting work?',
     ],
     tracksTitle: 'Where Zebra is strongest',
@@ -861,7 +861,7 @@ export const searchPages: SearchPage[] = [
       {
         question: 'Can Zebra export everything?',
         answer:
-          'Zebra focuses on doctor-ready PDF report export with Premium. Check the current app for available export options.',
+          'Yes. You can export all your entries as a CSV file on the free plan, and open it in a spreadsheet. The doctor-ready PDF report is part of Premium.',
       },
     ],
     comparison: {
@@ -965,7 +965,7 @@ export function getSoftwareApplicationSchema(page: SearchPage) {
         priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',
         url: siteConfig.appStore.url,
-        description: 'Free tracking tier with core tracking features and 30 days of history.',
+        description: 'Free tracking tier with core tracking features, all your entries, CSV export, and the last 30 days in Understand.',
       },
       {
         '@type': 'Offer',

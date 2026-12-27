@@ -6,7 +6,7 @@ description: "Learn what to log in a morning POTS symptom tracker, including wak
 excerpt: "A practical guide to tracking morning POTS symptoms, getting out of bed, hydration, salt, breakfast, medication timing, heart rate, blood pressure, dizziness, brain fog, recovery, and doctor-ready summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -76,6 +76,15 @@ faq:
 Some people with [POTS](/knowledge/pots/), [dysautonomia](/knowledge/dysautonomia/), [orthostatic intolerance](/knowledge/orthostatic-intolerance/), Long COVID, EDS or HSD overlap, ME/CFS, migraine, or chronic illness notice that mornings are harder than the rest of the day. Getting out of bed may bring dizziness, racing heart, nausea, shakiness, weakness, brain fog, sweating, headache, or a need to sit back down.
 
 A morning POTS symptom tracker does not diagnose POTS, dysautonomia, low blood pressure, dehydration, sleep disorders, medication effects, or any other condition. It helps you bring a clearer first-hour pattern to a clinician: what happened after waking, what changed the symptoms, and how much of the morning was affected.
+
+**Get help before you log.** Call 911 or your local emergency number for:
+
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+
+These signs come from MedlinePlus, the US National Library of Medicine's patient site. Follow any urgent-care plan your clinician has given you too. For anything else that is new, severe, one-sided or different from your usual pattern, contact your clinician or urgent care.
 
 ## Start With Wake Time And Sleep Context
 
@@ -155,8 +164,6 @@ Common morning notes may include:
 - weakness
 - [brain fog](/knowledge/brain-fog/)
 - [fatigue](/knowledge/fatigue/)
-
-If symptoms are new, severe, one-sided, or different from your usual pattern, follow your clinician's guidance about urgent care.
 
 ## Record What Helped
 

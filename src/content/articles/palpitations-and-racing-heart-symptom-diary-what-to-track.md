@@ -6,7 +6,7 @@ description: "Learn what to track in a palpitations and racing heart symptom dia
 excerpt: "A practical guide to tracking palpitations, racing heart, skipped beats, heart rate, posture, dizziness, triggers, medication context, recovery, and appointment-ready summaries."
 author: "roman-bun"
 publishedAt: "2026-08-09"
-updatedAt: "2026-08-09"
+updatedAt: "2026-12-27"
 nextReview: "2027-02-09"
 lastReviewed: "2026-08-09"
 featured: false
@@ -65,7 +65,7 @@ faq:
   - question: "Can a symptom diary diagnose palpitations?"
     answer: "No. A diary can organize episode history, but diagnosis may require clinician evaluation, ECG, Holter monitor, blood tests, or other testing."
   - question: "When are palpitations urgent?"
-    answer: "Seek emergency care for palpitations with chest pain or pressure, fainting, severe shortness of breath, severe dizziness, confusion, or symptoms your clinician has told you are urgent."
+    answer: "MedlinePlus says to call 911 or your local emergency number for palpitations if you lose alertness or consciousness, or if you have chest pain, shortness of breath, unusual sweating, or dizziness or lightheadedness. Confusion is also a reason to call. Follow any urgent-care plan your clinician has given you too."
   - question: "Should I track heart rate every time?"
     answer: "Only if it is already part of your care plan and it does not worsen symptoms or anxiety. If you measure it, note the number, time, and whether you were lying, sitting, standing, exercising, or resting."
   - question: "Is Zebra medical advice?"
@@ -80,7 +80,7 @@ A palpitations diary does not diagnose an arrhythmia, POTS, dysautonomia, or any
 
 **Short answer:** for each episode, record when it started and stopped, what you were doing, your position, your heart rate if you measured it, how you felt (dizziness, chest discomfort, breathlessness), and how long it took to recover. Note medicines, caffeine and hydration in the day before. [Cleveland Clinic's overview of heart palpitations](https://my.clevelandclinic.org/health/diseases/17084-heart-palpitations) describes the symptoms that clinicians ask about.
 
-Seek urgent care for chest pain, fainting, or breathlessness that does not settle; a diary does not replace that.
+**Get help before you log.** [MedlinePlus](https://medlineplus.gov/ency/article/003081.htm) says to call 911 or your local emergency number for palpitations if you lose alertness or consciousness, or if you have chest pain, shortness of breath, unusual sweating, or dizziness or lightheadedness. Confusion is also a reason to call. If you have POTS and often feel dizzy with a fast heartbeat, ask your clinician now which changes should make you call. Get urgent care for a racing or irregular heartbeat that does not settle.
 
 ## Start With The Episode Basics
 
@@ -142,7 +142,7 @@ Track whether you had:
 - unusual fatigue afterward
 - panic feeling or adrenaline surge
 
-Seek urgent medical help for chest pain or pressure, fainting, severe shortness of breath, severe dizziness, confusion, or a racing or irregular heartbeat that does not resolve quickly.
+Some of these are emergency signs when they come with palpitations. The list is [near the top of this guide](#what-should-a-palpitations-diary-record).
 
 ## Keep Possible Triggers Nearby
 
@@ -237,7 +237,7 @@ Before a cardiology, neurology, primary care, dysautonomia, Long COVID, or EDS a
 - medication, caffeine, hydration, and salt context
 - what helps them settle
 - functional impact
-- any urgent symptoms: chest pain, fainting, severe shortness of breath, severe dizziness, or confusion
+- any emergency signs: loss of consciousness, confusion, chest pain, shortness of breath, unusual sweating or dizziness
 
 Helpful questions:
 
@@ -267,6 +267,6 @@ It does not diagnose palpitations or heart rhythm problems. It helps you bring a
 ## Key Takeaways
 
 - Track timing, rhythm feeling, heart rate if measured, posture, symptoms, triggers, medications, hydration, and recovery together.
-- Palpitations with chest pain, fainting, severe shortness of breath, or severe dizziness need urgent care.
+- Palpitations with loss of consciousness, confusion, chest pain, shortness of breath, unusual sweating or dizziness are a reason to call 911 or your local emergency number.
 - Position matters: lying, sitting, standing, showering, and exertion tell different stories.
 - A short, consistent episode diary can make cardiology or dysautonomia visits easier.

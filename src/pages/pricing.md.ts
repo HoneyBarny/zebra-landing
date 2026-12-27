@@ -12,7 +12,8 @@ Zebra is available for iPhone on the Apple App Store: ${siteConfig.appStore.url}
 ## Free
 
 - Core tracking features
-- 30 days of history
+- Every entry you make, with CSV export
+- The last 30 days in the Understand tab
 - Track flares, symptoms, medications, salt, water, triggers, notes, appointment context, and orthostatic vitals
 
 ## Premium

@@ -6,7 +6,7 @@ description: "Learn how to track coat-hanger pain and limb heaviness in dysauton
 excerpt: "A practical guide to tracking neck-and-shoulder coat-hanger pain, heavy limbs, and upright fatigue with enough context for a medical appointment."
 author: "roman-bun"
 publishedAt: "2026-08-08"
-updatedAt: "2026-09-02"
+updatedAt: "2026-12-27"
 nextReview: "2027-03-02"
 lastReviewed: "2026-09-02"
 featured: false
@@ -63,7 +63,7 @@ faq:
   - question: "Is limb heaviness part of dysautonomia?"
     answer: "Some people with orthostatic intolerance or orthostatic hypotension report weakness, heaviness, fatigue, or reduced stamina while upright. Your clinician should interpret whether it fits your condition."
   - question: "When should neck, shoulder, or limb symptoms be urgent?"
-    answer: "Ask your clinician what is urgent for you. Seek urgent care for symptoms such as chest pain, trouble breathing, sudden weakness, one-sided symptoms, fainting injury, severe new headache, or symptoms that feel unusual or severe."
+    answer: "Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, a sudden severe headache, or signs of a stroke such as a drooping face, a weak arm or slurred speech. Seek urgent care for any other chest pain or trouble breathing, an injury from fainting, or for symptoms that are new, severe or one-sided. Ask your clinician what else is urgent for you."
   - question: "Is Zebra medical advice?"
     answer: "No. Zebra helps organize patient-entered history for appointments. It does not diagnose, treat, or replace medical care."
 ---
@@ -193,15 +193,20 @@ Do not force vital tracking during an unsafe episode. If you feel faint, get saf
 
 Because neck, shoulder, arm, leg, and weakness symptoms can have many causes, mark anything that is new, severe, one-sided, or unusual for you.
 
-Seek urgent care for concerning symptoms such as:
+Call 911 or your local emergency number for:
 
-- chest pain
-- trouble breathing
-- sudden weakness
-- one-sided weakness or numbness
-- new trouble speaking
-- fainting with injury
-- severe new headache
+- [chest pain](https://medlineplus.gov/ency/article/003079.htm) that is sudden, crushing or comes with shortness of breath
+- [trouble breathing](https://medlineplus.gov/ency/article/003075.htm) that is sudden or severe
+- [signs of a stroke](https://medlineplus.gov/ency/article/000726.htm), such as a drooping face, a weak arm or slurred speech
+- sudden weakness or numbness, especially on one side
+- a [headache](https://medlineplus.gov/ency/article/003024.htm) that is sudden and severe
+- [fainting](https://medlineplus.gov/ency/article/003092.htm) with chest pain, a pounding or irregular heartbeat, a seizure or slow recovery
+
+Seek urgent care for:
+
+- any other chest pain or trouble breathing
+- an injury from fainting
+- a severe new headache that came on more slowly
 - symptoms that feel very different from your usual pattern
 
 Zebra can help organize notes, but it cannot decide whether a symptom is safe.
@@ -260,7 +265,7 @@ Some people with orthostatic intolerance or orthostatic hypotension report weakn
 
 ### When should neck, shoulder, or limb symptoms be urgent?
 
-Ask your clinician what is urgent for you. Seek urgent care for symptoms such as chest pain, trouble breathing, sudden weakness, one-sided symptoms, fainting injury, severe new headache, or symptoms that feel unusual or severe.
+Call 911 or your local emergency number for sudden or severe chest pain or trouble breathing, a sudden severe headache, or signs of a stroke such as a drooping face, a weak arm or slurred speech. Seek urgent care for any other chest pain or trouble breathing, an injury from fainting, or for symptoms that are new, severe or one-sided. Ask your clinician what else is urgent for you.
 
 ### Is Zebra medical advice?
 

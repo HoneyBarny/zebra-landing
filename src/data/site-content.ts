@@ -45,7 +45,7 @@ const faqItems = [
   {
     question: 'What does Premium include?',
     answer:
-      'The free tier includes core tracking and 30 days of history. Premium adds longer history views and doctor-ready PDF report export.',
+      'The free tier includes core tracking, every entry you make, CSV export, and the last 30 days in Understand. Premium adds longer history views and doctor-ready PDF report export.',
   },
 ] as const;
 
@@ -138,7 +138,7 @@ export const homePage = {
     items: [
       {
         title: 'POTS and dysautonomia flares',
-        body: 'Track severity, duration, triggers, recovery, and what changed so a flare does not have to be reconstructed from memory later.',
+        body: 'Track severity, triggers, daily impact, and what changed so a flare does not have to be reconstructed from memory later.',
       },
       {
         title: 'Symptoms and brain fog',
@@ -502,7 +502,7 @@ export const homePage = {
     checklist: [
       {
         label: 'Recent flares',
-        body: 'Track severity, duration, and what changed so the worst days do not disappear once the flare passes.',
+        body: 'Track severity, daily impact, and what changed so the worst days do not disappear once the flare passes.',
       },
       {
         label: 'Top symptoms',
@@ -546,7 +546,7 @@ export const homePage = {
     ],
     samplePreview: {
       eyebrow: 'Sample report',
-      title: 'What a one-page appointment view can look like',
+      title: 'What an appointment summary can look like',
       meta: 'Example only, using fake patient data.',
       rows: [
         { label: 'Main change', value: 'More dizziness and fatigue after short standing tasks' },
@@ -1026,7 +1026,7 @@ export const homePage = {
           priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
           url: siteConfig.appStore.url,
-          description: 'Free tracking tier with core tracking features and 30 days of history.',
+          description: 'Free tracking tier with core tracking features, all your entries, CSV export, and the last 30 days in Understand.',
         },
         {
           '@type': 'Offer',
@@ -1918,7 +1918,7 @@ export const termsPage = {
     {
       heading: 'Free tier',
       paragraphs: [
-        'The free tier includes all tracking features and 30 days of history. No payment information is required to use the free tier.',
+        'The free tier includes all tracking features, every entry you make, CSV export, and the last 30 days in the Understand tab. No payment information is required to use the free tier.',
       ],
     },
     {

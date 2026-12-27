@@ -4,7 +4,7 @@ nextReview: "2027-03-10"
 title: "How to Build a Doctor-Ready Timeline of Flares"
 status: "published"
 publishedAt: "2026-09-11"
-updatedAt: "2026-09-11"
+updatedAt: "2026-12-27"
 subtitle: "A flare timeline is not a diary of everything that happened. It is a short, dated account of your worst stretches, built so a clinician can see the pattern in under a minute instead of hearing it rebuilt from memory in the room. A handful of well-tracked flares is more useful than months of scattered notes."
 description: "Learn how to build a doctor-ready timeline of flares, including what to track for each one, how far back to go, and how to keep it from becoming a second job."
 excerpt: "Learn how to build a doctor-ready timeline of flares, including what to track for each one, how far back to go, and how to keep it from becoming a second job."
@@ -145,7 +145,7 @@ If you are short on energy, this is enough for each flare:
 - Around that time: [context, not a cause]
 - What helped: [if anything]
 
-Repeat for each significant flare in the window you chose. Zebra's [doctor report](/doctor-report/) builds this same structure automatically from your day-to-day tracking, so you are not assembling it by hand before the appointment.
+Repeat for each significant flare in the window you chose. Zebra's [doctor report](/doctor-report/) organizes severity, symptoms and daily impact from your day-to-day tracking, so you only need to add how long each flare lasted.
 
 ## Common mistakes when building a flare timeline
 
@@ -181,12 +181,12 @@ Zebra is built to turn day-to-day tracking into exactly this kind of timeline wi
 
 Instead of reconstructing flares from memory, Zebra can help you keep:
 
-- flare dates, severity, and duration
+- flare dates and severity, with how long each one lasted in your notes
 - main symptoms and functional impact
 - context around each flare, kept separate from causal claims
 - medication and routine notes alongside them
 
-so that by the time an appointment comes around, the timeline already exists. Zebra's doctor report turns this history into a one-page summary you can review beforehand, with the option to look deeper into any single flare if needed.
+so that by the time an appointment comes around, the timeline already exists. Zebra's doctor report turns the last 30 days into a PDF you can review beforehand. Creating the PDF is part of Premium.
 
 Zebra does not identify triggers or diagnose a pattern. It helps you keep an accurate, organized timeline so you and a clinician can look at the same history together.
 
