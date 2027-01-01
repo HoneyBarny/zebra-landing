@@ -1822,7 +1822,7 @@ export const privacyPage = {
     {
       heading: 'Anonymous usage analytics (app and website)',
       paragraphs: [
-        'The app and this website send anonymous usage counts to PostHog, an analytics service, so we can see where Zebra is hard to use. In the app these are events such as: the app was opened, an onboarding screen was shown, onboarding was finished, a first entry was saved, the plans screen was shown, a purchase was completed. On this website they are page visits and presses of the App Store buttons.',
+        'The app and this website send anonymous usage counts to PostHog, an analytics service, so we can see where Zebra is hard to use. In the app these are events such as: the app was opened, an onboarding screen was shown, onboarding was finished, a first entry was saved, the plans screen was shown or closed, a plan was tapped, a purchase was started, cancelled, failed or completed. On this website they are page visits and presses of the App Store buttons.',
         'They never include your health information: no symptoms, conditions, flare severity, notes, medications, test results or doctor reports. Each event carries a random identifier that is not linked to your name, email address or Apple ID, plus details such as the app version and how many days ago you installed it. PostHog is set not to keep your IP address or work out your location, and nothing is recorded on screen.',
         'On this website nothing is stored in your browser for this: no cookie and no local storage. In the app you can turn it off at any time in Me → Data and privacy → Share anonymous usage. PostHog holds these events in the United States.',
       ],

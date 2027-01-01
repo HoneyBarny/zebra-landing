@@ -15,7 +15,7 @@ Zebra is private by design. The current landing page describes Zebra as an iPhon
 - Zebra does not require a Zebra account.
 - Zebra does not run a separate Zebra health-data server.
 - Zebra summarizes patient-entered history for the user's own care conversations.
-- The iOS app contains no advertising SDK. It sends anonymous usage events (app opened, onboarding steps, first entry, paywall shown, purchase) to PostHog, with a random ID, no IP address kept, no location and no health information. Users can turn this off in Me → Data and privacy.
+- The iOS app contains no advertising SDK. It sends anonymous usage events (app opened, onboarding steps, first entry, paywall shown or closed, plan tapped, purchase started, cancelled, failed or completed) to PostHog, with a random ID, no IP address kept, no location and no health information. Users can turn this off in Me → Data and privacy.
 - The iOS app passes RevenueCat, its subscription service, a token from Apple. RevenueCat uses it to ask Apple which Apple Ads campaign and search keyword led to the install, if any. It contains no health data and does not use the device's advertising identifier.
 
 ## Marketing Website
